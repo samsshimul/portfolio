@@ -1,0 +1,118 @@
+import type { Lang } from "@/types/portfolio";
+
+export const UI_COPY = {
+  nav: {
+    about: { en: "About", bn: "পরিচিতি" },
+    research: { en: "Research", bn: "গবেষণা" },
+    projects: { en: "Projects", bn: "প্রজেক্ট" },
+    leadership: { en: "Leadership", bn: "নেতৃত্ব" },
+    nirman: { en: "নির্মাণ", bn: "নির্মাণ" },
+    certificates: { en: "Certificates", bn: "সার্টিফিকেট" },
+    contact: { en: "Contact", bn: "যোগাযোগ" },
+    getInTouch: { en: "Get in Touch", bn: "যোগাযোগ করুন" },
+  },
+  hero: {
+    viewResearch: { en: "View Research", bn: "গবেষণা দেখুন" },
+    downloadCv: { en: "Download CV", bn: "সিভি ডাউনলোড করুন" },
+    focusStrip: {
+      en: "3D Printed Concrete · Geotechnical Engineering · Ex-Glorians · নির্মাণ",
+      bn: "থ্রিডি প্রিন্টেড কংক্রিট · জিওটেকনিক্যাল প্রকৌশল · এক্স-গ্লোরিয়ানস · নির্মাণ",
+    },
+    quickStats: {
+      cgpa: { en: "Live CGPA", bn: "বর্তমান সিজিপিএ" },
+      geotech: { en: "CE 341 Geotech I", bn: "জিওটেকনিক্যাল I" },
+      certs: { en: "Verified & Tracked Certs", bn: "মোট সার্টিফিকেট ও অর্জন" },
+      grad: { en: "Expected Graduation", bn: "সম্ভাব্য স্নাতক" },
+    },
+  },
+  sections: {
+    aboutTitle: { en: "About & Education", bn: "পরিচিতি ও শিক্ষাগত যোগ্যতা" },
+    aboutEyebrow: { en: "ACADEMIC PROFILE", bn: "একাডেমিক পরিচিতি" },
+    educationTitle: { en: "Education", bn: "শিক্ষাগত যোগ্যতা" },
+    courseworkLabel: { en: "Selected Coursework", bn: "নির্বাচিত কোর্সসমূহ" },
+    experienceTitle: { en: "Experience", bn: "অভিজ্ঞতা" },
+    researchTitle: { en: "Research Focus", bn: "গবেষণার ক্ষেত্র" },
+    researchEyebrow: { en: "CLIMATE-RESILIENT & SMART INFRASTRUCTURE", bn: "জলবায়ু-সহনশীল ও স্মার্ট অবকাঠামো" },
+    projectsTitle: { en: "Featured Projects", bn: "উল্লেখযোগ্য প্রজেক্ট" },
+    projectsEyebrow: { en: "LAB, FIELD & STUDY", bn: "ল্যাব, মাঠপর্যায় ও গবেষণা" },
+    viewAllProjects: { en: "View All Projects", bn: "সকল প্রজেক্ট দেখুন" },
+    certsTitle: { en: "Certificates & Achievements", bn: "সার্টিফিকেট ও অর্জনসমূহ" },
+    certsEyebrow: { en: "CLICK ANY ROW TO INSPECT", bn: "বিস্তারিত দেখতে যেকোনো শিরোনামে ক্লিক করুন" },
+    viewAllCerts: { en: "View All 27 Certificates", bn: "সকল ২৭টি সার্টিফিকেট দেখুন" },
+    leadershipTitle: { en: "Leadership & Volunteering", bn: "নেতৃত্ব ও স্বেচ্ছাসেবা" },
+    leadershipEyebrow: { en: "CAMPUS, ALUMNI & GLOBAL CHAPTERS", bn: "ক্যাম্পাস, অ্যালামনাই ও আন্তর্জাতিক অধ্যায়" },
+    viewFullTimeline: { en: "View Full Timeline", bn: "সম্পূর্ণ টাইমলাইন দেখুন" },
+    nirmanEyebrow: { en: "SCIENCE COMMUNICATION", bn: "বিজ্ঞান যোগাযোগ" },
+    nirmanCta: { en: "Explore নির্মাণ Hub", bn: "নির্মাণ পাতা দেখুন" },
+    nirmanWatch: { en: "Visit YouTube Channel", bn: "ইউটিউব চ্যানেল দেখুন" },
+    contactTitle: { en: "Get in Touch", bn: "যোগাযোগ করুন" },
+    contactEyebrow: { en: "RESEARCH, INTERNSHIPS & COLLABORATION", bn: "গবেষণা, ইন্টার্নশিপ ও সহযোগিতা" },
+    skillsTitle: { en: "Technical Skills & Tools", bn: "কারিগরি দক্ষতা ও সফটওয়্যার" },
+  },
+  certs: {
+    searchPlaceholder: { en: "Search title, issuer, or credential ID...", bn: "শিরোনাম, প্রতিষ্ঠান বা আইডি খুঁজুন..." },
+    all: { en: "All", bn: "সবগুলো" },
+    issuer: { en: "Issuer", bn: "প্রদানকারী" },
+    date: { en: "Date", bn: "তারিখ" },
+    credentialId: { en: "Credential ID", bn: "সার্টিফিকেট আইডি" },
+    signatory: { en: "Signatory", bn: "স্বাক্ষরকারী" },
+    previewBtn: { en: "Preview Certificate", bn: "সার্টিফিকেট দেখুন" },
+    openDriveBtn: { en: "Open in Google Drive", bn: "Google Drive-এ খুলুন" },
+    verifyBtn: { en: "Verify on LearnLab", bn: "LearnLab-এ যাচাই করুন" },
+    requestPdf: { en: "Request Official PDF", bn: "অফিসিয়াল PDF চান" },
+    previewPending: { en: "Preview file pending upload.", bn: "সার্টিফিকেট ফাইল শীঘ্রই যুক্ত হবে।" },
+    driveNote: {
+      en: "If a preview prompts for access, open in Drive or use 'Request Official PDF'.",
+      bn: "প্রিভিউতে অ্যাক্সেস চাইলে Drive-এ খুলুন অথবা 'অফিসিয়াল PDF চান' বাটনে ক্লিক করুন।",
+    },
+    noMatches: { en: "No certificates match your current filter.", bn: "এই ফিল্টারে কোনো সার্টিফিকেট পাওয়া যায়নি।" },
+  },
+  projects: {
+    all: { en: "All", bn: "সবগুলো" },
+    materials: { en: "Materials / 3DPC", bn: "উপকরণ / 3DPC" },
+    structural: { en: "Structural", bn: "স্ট্রাকচারাল" },
+    geotech_surveying: { en: "Geotech & Surveying", bn: "জিওটেক ও সার্ভেয়িং" },
+    digital: { en: "Digital Tools", bn: "ডিজিটাল টুলস" },
+    statusActive: { en: "Active", bn: "চলমান" },
+    statusCompleted: { en: "Completed", bn: "সম্পন্ন" },
+    statusProposed: { en: "Proposed (Unpublished)", bn: "প্রস্তাবিত (অপ্রকাশিত)" },
+    statusDraft: { en: "Template Slot", bn: "টেমপ্লেট স্লট" },
+  },
+  contact: {
+    copyEmail: { en: "Copy", bn: "কপি" },
+    copied: { en: "Copied!", bn: "কপি হয়েছে!" },
+    formName: { en: "Your Name", bn: "আপনার নাম" },
+    formEmail: { en: "Email Address", bn: "ইমেইল ঠিকানা" },
+    formSubject: { en: "Subject", bn: "বিষয়" },
+    formMessage: { en: "Message", bn: "বার্তা" },
+    formSend: { en: "Send Message", bn: "বার্তা পাঠান" },
+    formSent: {
+      en: "Message sent! I'll get back to you soon.",
+      bn: "বার্তা পাঠানো হয়েছে! শীঘ্রই আপনার সাথে যোগাযোগ করব।",
+    },
+    formMailtoNotice: {
+      en: "Your email app has been opened with this message pre-filled. You can also email shimulmade2010@gmail.com directly.",
+      bn: "এই বার্তাসহ আপনার ইমেইল অ্যাপ খোলা হয়েছে। সরাসরি shimulmade2010@gmail.com ঠিকানাতেও লিখতে পারেন।",
+    },
+  },
+  cv: {
+    modalTitle: { en: "Generate Tailored CV", bn: "কাস্টম সিভি তৈরি করুন" },
+    modalSubtitle: {
+      en: "Deterministic, ATS-safe resume built directly from verified portfolio data—zero hallucinated facts.",
+      bn: "যাচাইকৃত তথ্য থেকে তৈরি ATS-বান্ধব ও প্রিন্ট-রেডি সিভি—সম্পূর্ণ নির্ভুল।",
+    },
+    step1: { en: "1. What is this CV for?", bn: "১. এই সিভিটি কোন কাজের জন্য?" },
+    step2: { en: "2. Emphasize areas & language", bn: "২. গুরুত্বপূর্ণ ক্ষেত্র ও ভাষা নির্বাচন করুন" },
+    exportLang: { en: "CV Output Language", bn: "সিভির ভাষা" },
+    previewBtn: { en: "Open Preview & Save as PDF", bn: "প্রিভিউ ও PDF সংরক্ষণ করুন" },
+    printBtn: { en: "Save / Print as PDF", bn: "PDF হিসেবে সংরক্ষণ / প্রিন্ট করুন" },
+    printHint: {
+      en: "In the print dialog, choose 'Save as PDF' and turn off 'Headers and footers' for a clean A4 CV. Always outputs in crisp light-mode paper styling.",
+      bn: "প্রিন্ট ডায়ালগে 'Save as PDF' নির্বাচন করুন এবং 'Headers and footers' বন্ধ রাখুন। এটি স্বয়ংক্রিয়ভাবে পরিষ্কার সাদা A4 পেজে প্রিন্ট হবে।",
+    },
+  },
+} as const;
+
+export function pick(text: { en: string; bn: string }, lang: Lang): string {
+  return text[lang] || text.en;
+}

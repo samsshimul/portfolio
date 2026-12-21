@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-bn: var(--font-hind-siliguri), "Noto Sans Bengali", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --border-grid: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-navy: #14284b;
+  --accent-steel: #3b6ea5;
+  --backdrop-disc: #dbe4ee;
+  --grid-line: rgba(20, 40, 75, 0.045);
+  --grid-line-major: rgba(20, 40, 75, 0.08);
+}
+
+.dark {
+  --bg-canvas: #0b1220;
+  --bg-surface: #111b2e;
+  --bg-elevated: #17243c;
+  --border-grid: #1e3150;
+  --border-strong: #2c436b;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent-navy: #93c5fd;
+  --accent-steel: #60a5fa;
+  --backdrop-disc: #182640;
+  --grid-line: rgba(147, 197, 253, 0.05);
+  --grid-line-major: rgba(147, 197, 253, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="bn"] body {
+  font-family: var(--font-bn), var(--font-sans);
+}
+
+.blueprint-bg {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to right, var(--grid-line-major) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line-major) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 96px 96px, 96px 96px;
+}
+
+.hero-portrait-mask {
+  -webkit-mask-image: linear-gradient(to right, black 72%, rgba(0, 0, 0, 0.85) 84%, transparent 100%);
+  mask-image: linear-gradient(to right, black 72%, rgba(0, 0, 0, 0.85) 84%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .parallax-layer {
+    transform: none !important;
+  }
+}
+
+/* Lock exported CVs strictly to crisp light, print-safe A4 paper */
+@page {
+  size: A4;
+  margin: 12mm 14mm;
+}
+
+@media print {
+  :root,
+  .dark {
+    --bg-canvas: #ffffff !important;
+    --bg-surface: #ffffff !important;
+    --bg-elevated: #f8fafc !important;
+    --border-grid: #cbd5e1 !important;
+    --border-strong: #94a3b8 !important;
+    --text-primary: #0f172a !important;
+    --text-secondary: #334155 !important;
+    --text-muted: #475569 !important;
+    --accent-navy: #14284b !important;
+    --accent-steel: #1e40af !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 10pt !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .cv-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

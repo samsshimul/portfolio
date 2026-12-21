@@ -1,0 +1,1691 @@
+{
+  "meta": {
+    "lastUpdated": "December 2026",
+    "defaultLang": "en",
+    "showPublications": false,
+    "totalCreditsEarned": 78.5,
+    "runningCredits": 21.0,
+    "cgpa": "3.95",
+    "batch": "Spring 2024 (Batch 054)",
+    "expectedGraduation": "May 2028"
+  },
+  "profile": {
+    "name": {
+      "en": "Sams Mohammad Shimul",
+      "bn": "শামস মোহাম্মদ শিমুল"
+    },
+    "shortName": "SMS",
+    "headline": {
+      "en": "Civil Engineering Undergraduate | Structural & Geotechnical Enthusiast | Researcher",
+      "bn": "পুরকৌশল স্নাতক শিক্ষার্থী | স্ট্রাকচারাল ও জিওটেকনিক্যাল প্রকৌশল অনুরাগী | গবেষক"
+    },
+    "badge": {
+      "en": "UAP · CGPA 3.95",
+      "bn": "UAP · সিজিপিএ ৩.৯৫"
+    },
+    "bio": {
+      "en": "Pursuing a BSc in Civil Engineering at the University of Asia Pacific. Focused on 3D printed concrete (3DPC), structural behavior, geotechnical engineering, and climate-resilient infrastructure—combining lab experimentation with data-driven tools and public science communication.",
+      "bn": "ইউনিভার্সিটি অব এশিয়া প্যাসিফিক (UAP)-এ পুরকৌশলে স্নাতক অধ্যয়নরত। আমার কাজের মূল ক্ষেত্র থ্রিডি প্রিন্টেড কংক্রিট (3DPC), স্ট্রাকচারাল ও জিওটেকনিক্যাল প্রকৌশল এবং জলবায়ু-সহনশীল অবকাঠামো—যেখানে ল্যাব গবেষণা, ডেটা-চালিত প্রযুক্তি ও বিজ্ঞান যোগাযোগ একসাথে যুক্ত।"
+    },
+    "aboutExtended": {
+      "en": "Alongside maintaining a 3.95 CGPA (with 92% marks in Geotechnical Engineering I and 3× Vice Chancellor's Honour List recognition), I lead student research and innovation initiatives as General Secretary of the Research & Innovation Club (RIC) at UAP, mentor juniors through UAP CE Student Aid, and co-create Bangla engineering explainer videos on YouTube through নির্মাণ (@nirman-edu).",
+      "bn": "৩.৯৫ সিজিপিএ (জিওটেকনিক্যাল ইঞ্জিনিয়ারিং I-এ ৯২% নম্বর এবং ৩× ভাইস চ্যান্সেলরস অনার লিস্ট স্বীকৃতি) বজায় রাখার পাশাপাশি আমি UAP-এর রিসার্চ অ্যান্ড ইনোভেশন ক্লাব (RIC)-এর সাধারণ সম্পাদক হিসেবে নেতৃত্ব দিচ্ছি, UAP CE Student Aid-এর মাধ্যমে জুনিয়রদের মেন্টরিং করছি এবং YouTube চ্যানেল নির্মাণ (@nirman-edu)-এর মাধ্যমে বাংলায় সহজবোধ্য প্রকৌশল কনটেন্ট তৈরি করছি।"
+    },
+    "location": {
+      "en": "Savar / Dhaka, Bangladesh",
+      "bn": "সাভার / ঢাকা, বাংলাদেশ"
+    },
+    "email": "shimulmade2010@gmail.com",
+    "whatsapp": "+8801754499769",
+    "linkedinUrl": "https://www.linkedin.com/in/sams-mohammad-shimul-6197a5312",
+    "githubUrl": "https://github.com/samsshimul",
+    "researchGateUrl": null,
+    "youtube": {
+      "name": "নির্মাণ",
+      "handle": "@nirman-edu",
+      "url": "https://youtube.com/@nirman-edu",
+      "tagline": {
+        "en": "Bangla educational explainers simplifying civil engineering and technical concepts.",
+        "bn": "পুরকৌশল ও কারিগরি বিষয়সমূহকে সহজ বাংলায় তুলে ধরার শিক্ষামূলক ইউটিউব চ্যানেল।"
+      },
+      "description": {
+        "en": "Co-founded নির্মাণ to bridge textbook civil engineering theory with clear visual storytelling in Bangla—producing structured scripts, SRT-timed subtitles, and accessible explainers for students and curious learners.",
+        "bn": "পাঠ্যবইয়ের জটিল পুরকৌশল তত্ত্বগুলোকে সহজ বাংলা ও ভিজ্যুয়াল ব্যাখ্যার মাধ্যমে শিক্ষার্থীদের কাছে পৌঁছে দিতেই নির্মাণ-এর যাত্রা। প্রতিটি ভিডিওতে সুনির্দিষ্ট স্ক্রিপ্ট, সময়-সামঞ্জস্যপূর্ণ SRT সাবটাইটেল এবং পরিষ্কার ভিজ্যুয়াল উপস্থাপনা ব্যবহার করা হয়।"
+      }
+    }
+  },
+  "education": [
+    {
+      "id": "edu_bsc_uap",
+      "degree": {
+        "en": "BSc in Civil Engineering",
+        "bn": "বিএসসি ইন সিভিল ইঞ্জিনিয়ারিং"
+      },
+      "institution": {
+        "en": "University of Asia Pacific (UAP)",
+        "bn": "ইউনিভার্সিটি অব এশিয়া প্যাসিফিক (UAP)"
+      },
+      "location": {
+        "en": "Dhaka, Bangladesh",
+        "bn": "ঢাকা, বাংলাদেশ"
+      },
+      "period": {
+        "en": "Spring 2024 – May 2028 (Expected)",
+        "bn": "স্প্রিং ২০২৪ – মে ২০২৮ (সম্ভাব্য)"
+      },
+      "score": {
+        "en": "CGPA 3.95 / 4.00 (78.50 credits earned, as of Spring 2026)",
+        "bn": "সিজিপিএ ৩.৯৫ / ৪.০০ (৭৮.৫০ ক্রেডিট সম্পন্ন, স্প্রিং ২০২৬ পর্যন্ত)"
+      },
+      "details": [
+        {
+          "en": "92% marks in CE 341 — Geotechnical Engineering I (Soil Mechanics)",
+          "bn": "CE 341 — জিওটেকনিক্যাল ইঞ্জিনিয়ারিং I-এ ৯২% নম্বর"
+        },
+        {
+          "en": "3× Vice Chancellor's Honour List recognition; 21.00 running credits (Spring 2026)",
+          "bn": "৩× ভাইস চ্যান্সেলরস অনার লিস্ট স্বীকৃতি; ২১.০০ চলমান ক্রেডিট (স্প্রিং ২০২৬)"
+        }
+      ],
+      "coursework": [
+        "CE 311 — Structural Engineering I",
+        "CE 315 — Design of Concrete Structures I",
+        "CE 341 — Geotechnical Engineering I",
+        "CE 331 — Water Supply Engineering & Management",
+        "CE 361 — Open Channel Flow",
+        "CE 205/206 — Numerical Analysis & Programming",
+        "CE 105/106 — Surveying & Practical Surveying",
+        "IMG 303 — Business Management"
+      ],
+      "tags": [
+        "academic",
+        "structural",
+        "geotech",
+        "local_general"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 1,
+        "geotech": 1,
+        "general": 1
+      }
+    },
+    {
+      "id": "edu_hsc_mgsc",
+      "degree": {
+        "en": "Higher Secondary Certificate (HSC) — Science",
+        "bn": "উচ্চ মাধ্যমিক সার্টিফিকেট (HSC) — বিজ্ঞান বিভাগ"
+      },
+      "institution": {
+        "en": "Savar Cantonment Morning Glory School and College",
+        "bn": "সাভার ক্যান্টনমেন্ট মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ"
+      },
+      "location": {
+        "en": "Savar, Dhaka, Bangladesh",
+        "bn": "সাভার, ঢাকা, বাংলাদেশ"
+      },
+      "board": "Dhaka",
+      "period": {
+        "en": "2023",
+        "bn": "২০২৩"
+      },
+      "score": {
+        "en": "GPA 5.00 / 5.00 (Dhaka Board)",
+        "bn": "জিপিএ ৫.০০ / ৫.০০ (ঢাকা বোর্ড)"
+      },
+      "details": [
+        {
+          "en": "Served as Assistant College Prefect (Mar 2022 – Aug 2023)",
+          "bn": "অ্যাসিস্ট্যান্ট কলেজ প্রিফেক্ট হিসেবে দায়িত্ব পালন (মার্চ ২০২২ – আগস্ট ২০২৩)"
+        }
+      ],
+      "tags": [
+        "academic",
+        "local_general"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 2,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "edu_ssc_mgsc",
+      "degree": {
+        "en": "Secondary School Certificate (SSC) — Science",
+        "bn": "মাধ্যমিক স্কুল সার্টিফিকেট (SSC) — বিজ্ঞান বিভাগ"
+      },
+      "institution": {
+        "en": "Savar Cantonment Morning Glory School and College",
+        "bn": "সাভার ক্যান্টনমেন্ট মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ"
+      },
+      "location": {
+        "en": "Savar, Dhaka, Bangladesh",
+        "bn": "সাভার, ঢাকা, বাংলাদেশ"
+      },
+      "board": "Dhaka",
+      "period": {
+        "en": "2021",
+        "bn": "২০২১"
+      },
+      "score": {
+        "en": "GPA 5.00 / 5.00 (Dhaka Board)",
+        "bn": "জিপিএ ৫.০০ / ৫.০০ (ঢাকা বোর্ড)"
+      },
+      "details": [
+        {
+          "en": "Senior Patrol Leader (2019–2021) & Bangladesh Scouts SSC GPA-5 Appreciation",
+          "bn": "সিনিয়র প্যাট্রোল লিডার (২০১৯–২০২১) এবং বাংলাদেশ স্কাউটস এসএসসি জিপিএ-৫ সম্মাননা"
+        }
+      ],
+      "tags": [
+        "academic",
+        "local_general"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 3,
+        "geotech": 3,
+        "general": 3
+      }
+    }
+  ],
+  "researchInterests": [
+    {
+      "id": "ri_3dpc",
+      "title": {
+        "en": "3D Printed Concrete (3DPC) & Sustainable Materials",
+        "bn": "থ্রিডি প্রিন্টেড কংক্রিট (3DPC) ও টেকসই উপকরণ"
+      },
+      "description": {
+        "en": "Additive manufacturing workflows, printability constraints, and low-carbon cementitious mixes tailored to South Asian construction contexts.",
+        "bn": "দক্ষিণ এশিয়ার নির্মাণ প্রেক্ষাপটে থ্রিডি প্রিন্টিং কংক্রিট পদ্ধতি, উপাদানের গুণগত মান এবং পরিবেশবান্ধব কংক্রিট মিক্স ডিজাইন।"
+      },
+      "tags": [
+        "research_3dpc",
+        "mix_design"
+      ]
+    },
+    {
+      "id": "ri_struct",
+      "title": {
+        "en": "Structural Behavior & Integrity",
+        "bn": "স্ট্রাকচারাল আচরণ ও নিরাপত্তা"
+      },
+      "description": {
+        "en": "Load-path efficiency, truss performance, reinforced concrete design, and structural drawing accuracy for safe buildings.",
+        "bn": "লোড-পাথ দক্ষতা, ট্রাস স্ট্রাকচারের কর্মক্ষমতা, আরসিসি ডিজাইন এবং নিরাপদ ভবনের জন্য নির্ভুল স্ট্রাকচারাল ড্রয়িং।"
+      },
+      "tags": [
+        "competitions",
+        "cad_docs"
+      ]
+    },
+    {
+      "id": "ri_geotech",
+      "title": {
+        "en": "Geotechnical & Foundation Engineering",
+        "bn": "জিওটেকনিক্যাল ও ফাউন্ডেশন প্রকৌশল"
+      },
+      "description": {
+        "en": "Soil mechanics fundamentals, site characterization, surveying precision, and foundation resilience in alluvial soils.",
+        "bn": "মৃত্তিকা বলবিদ্যা, সাইট বিশ্লেষণ, জরিপের নির্ভুলতা এবং পলিমাটি অঞ্চলে টেকসই ফাউন্ডেশন নকশা।"
+      },
+      "tags": [
+        "surveying_geotech"
+      ]
+    },
+    {
+      "id": "ri_climate",
+      "title": {
+        "en": "Climate-Resilient & Data-Driven Infrastructure",
+        "bn": "জলবায়ু-সহনশীল ও ডেটা-চালিত অবকাঠামো"
+      },
+      "description": {
+        "en": "Applying Python, QGIS spatial analysis, and transportation/water simulation concepts to resilient urban and riverine infrastructure.",
+        "bn": "Python, QGIS স্থানিক বিশ্লেষণ এবং ট্রান্সপোর্ট ও পানি প্রবাহের সিমুলেশন ব্যবহার করে জলবায়ু-সহনশীল নগর অবকাঠামো পরিকল্পনা।"
+      },
+      "tags": [
+        "research_3dpc",
+        "surveying_geotech"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp_learnlab",
+      "role": {
+        "en": "Intern",
+        "bn": "ইন্টার্ন"
+      },
+      "organization": {
+        "en": "LearnLab",
+        "bn": "LearnLab"
+      },
+      "location": {
+        "en": "Dhaka, Bangladesh",
+        "bn": "ঢাকা, বাংলাদেশ"
+      },
+      "period": {
+        "en": "24 Jun 2026 – 23 Jul 2026 (30 Days)",
+        "bn": "২৪ জুন ২০২৬ – ২৩ জুলাই ২০২৬ (৩০ দিন)"
+      },
+      "credentialId": "IP2602002",
+      "verifyUrl": null,
+      "signatory": "Wamea Raisa Khan, SEng (Director)",
+      "bullets": [
+        {
+          "en": "Prepared structured engineering reports and spreadsheets following professional documentation standards.",
+          "bn": "পেশাদার ডকুমেন্টেশন মানদণ্ড অনুসরণ করে সুবিন্যস্ত প্রকৌশল রিপোর্ট ও স্প্রেডশিট প্রস্তুত করেছি।"
+        },
+        {
+          "en": "Formatted advanced mathematical notations, complex matrices, and multi-line formulas cleanly.",
+          "bn": "উচ্চতর গাণিতিক চিহ্ন, জটিল ম্যাট্রিক্স এবং বহু-লাইনের সমীকরণ সুস্পষ্টভাবে ফরম্যাট করেছি।"
+        },
+        {
+          "en": "Developed practical understanding of structural drawings and their construction applications.",
+          "bn": "স্ট্রাকচারাল ড্রয়িং এবং নির্মাণকাজে এর বাস্তব প্রয়োগ সম্পর্কে ব্যবহারিক দক্ষতা অর্জন করেছি।"
+        },
+        {
+          "en": "Applied analytical problem-solving, teamwork, task coordination, and inquiry-driven learning.",
+          "bn": "বিশ্লেষণাত্মক সমস্যা সমাধান, দলগত কাজ, কার্যসমন্বয় এবং অনুসন্ধানভিত্তিক শিক্ষায় অংশগ্রহণ করেছি।"
+        }
+      ],
+      "tags": [
+        "cad_docs",
+        "research_3dpc",
+        "mix_design",
+        "surveying_geotech"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 1,
+        "geotech": 1,
+        "general": 1
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_3dpc",
+      "title": {
+        "en": "3D Printed Concrete (3DPC) Research & Study",
+        "bn": "থ্রিডি প্রিন্টেড কংক্রিট (3DPC) গবেষণা ও পর্যালোচনা"
+      },
+      "status": "active",
+      "category": "materials",
+      "period": {
+        "en": "2026 – Ongoing",
+        "bn": "২০২৬ – চলমান"
+      },
+      "summary": {
+        "en": "Academic literature review and presentation investigating additive concrete manufacturing workflows, material rheology challenges, and adoption prospects in Bangladesh.",
+        "bn": "বাংলাদেশে থ্রিডি প্রিন্টেড কংক্রিটের কার্যপদ্ধতি, উপাদানগত সীমাবদ্ধতা এবং টেকসই ব্যবহারের সম্ভাবনা নিয়ে একাডেমিক গবেষণা পর্যালোচনা ও প্রেজেন্টেশন।"
+      },
+      "metrics": {
+        "en": "Focus: Sustainable Mixes & Printability",
+        "bn": "ফোকাস: টেকসই মিক্স ও প্রিন্টেবিলিটি"
+      },
+      "tools": [
+        "Literature Review",
+        "Presentation Design",
+        "LaTeX"
+      ],
+      "tags": [
+        "research_3dpc",
+        "mix_design"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 2,
+        "geotech": 3,
+        "general": 2
+      }
+    },
+    {
+      "id": "proj_mix_design",
+      "title": {
+        "en": "Fine Aggregate Concrete Mix Design (16 MPa)",
+        "bn": "ফাইন অ্যাগ্রিগেট কংক্রিট মিক্স ডিজাইন (১৬ MPa)"
+      },
+      "status": "completed",
+      "category": "materials",
+      "period": {
+        "en": "Concrete Lab Coursework",
+        "bn": "কংক্রিট ল্যাব কোর্সওয়ার্ক"
+      },
+      "summary": {
+        "en": "Laboratory mix design study combining 40% silt sand and 60% local sand at a 0.40 water-cement ratio, achieving 16 MPa compressive strength across fine aggregate tests.",
+        "bn": "০.৪০ ওয়াটার-সিমেন্ট অনুপাতে ৪০% সিল্ট বালি ও ৬০% লোকাল বালির সমন্বয়ে পরীক্ষাগারভিত্তিক মিক্স ডিজাইন, যেখানে ১৬ MPa কম্প্রেসিভ স্ট্রেংথ অর্জিত হয়।"
+      },
+      "metrics": {
+        "en": "40% Silt / 60% Local Sand · w/c 0.40 · 16 MPa",
+        "bn": "৪০% সিল্ট / ৬০% লোকাল বালি · w/c ০.৪০ · ১৬ MPa"
+      },
+      "tools": [
+        "Concrete Mix Design",
+        "Compression Testing",
+        "Lab Reporting"
+      ],
+      "tags": [
+        "mix_design",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 1,
+        "geotech": 2,
+        "general": 1
+      }
+    },
+    {
+      "id": "proj_ce105_survey",
+      "title": {
+        "en": "Engineering Surveying Fieldwork (CE 105 / 106)",
+        "bn": "ইঞ্জিনিয়ারিং সার্ভেয়িং ফিল্ডওয়ার্ক (CE 105 / 106)"
+      },
+      "status": "completed",
+      "category": "geotech_surveying",
+      "period": {
+        "en": "Fall 2024",
+        "bn": "ফল ২০২৪"
+      },
+      "summary": {
+        "en": "Comprehensive theoretical and practical surveying covering compass, traverse, tachometry, contouring, theodolite operations, EDM, hydrographic surveying, and photogrammetry.",
+        "bn": "কম্পাস, ট্র্যাভার্স, ট্যাকোমেট্রি, কনট্যুরিং, থিওডোলাইট, ইডিএম, হাইড্রোগ্রাফিক সার্ভেয়িং ও ফোটোগ্রামেট্রি অন্তর্ভুক্ত সম্পূর্ণ মাঠপর্যায়ের জরিপ ও অধ্যয়ন।"
+      },
+      "metrics": {
+        "en": "Grade: A+ in both CE 105 & CE 106",
+        "bn": "গ্রেড: CE 105 এবং CE 106 উভয়েই A+"
+      },
+      "tools": [
+        "Theodolite",
+        "Contouring",
+        "EDM Concepts"
+      ],
+      "tags": [
+        "surveying_geotech"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 3,
+        "geotech": 1,
+        "general": 2
+      }
+    },
+    {
+      "id": "proj_ce206_python",
+      "title": {
+        "en": "Numerical Analysis & Computer Programming Project (CE 206)",
+        "bn": "নিউমেরিক্যাল অ্যানালাইসিস ও কম্পিউটার প্রোগ্রামিং প্রজেক্ট (CE 206)"
+      },
+      "status": "completed",
+      "category": "digital",
+      "period": {
+        "en": "Fall 2025 (Awarded May 2026)",
+        "bn": "ফল ২০২৫ (পুরস্কৃত মে ২০২৬)"
+      },
+      "summary": {
+        "en": "Computational engineering programming project developed in Python for CE 206 Computer Programming Lab, earning the Best Presenter Award at UAP.",
+        "bn": "CE 206 কম্পিউটার প্রোগ্রামিং ল্যাবের জন্য Python-এ তৈরি কম্পিউটেশনাল প্রকৌশল প্রজেক্ট, যা UAP-তে বেস্ট প্রেজেন্টার অ্যাওয়ার্ড অর্জন করে।"
+      },
+      "metrics": {
+        "en": "Best Presenter Award (May 18, 2026) · A+",
+        "bn": "বেস্ট প্রেজেন্টার অ্যাওয়ার্ড (১৮ মে ২০২৬) · A+"
+      },
+      "tools": [
+        "Python",
+        "Numerical Methods",
+        "Technical Presentation"
+      ],
+      "tags": [
+        "cad_docs",
+        "research_3dpc",
+        "competitions"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 2,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "proj_proposed_rickshaw",
+      "title": {
+        "en": "Proposed Study: Savar E-Rickshaw Mobility & Network Modeling",
+        "bn": "প্রস্তাবিত গবেষণা: সাভার ই-রিকশা চলাচল ও নেটওয়ার্ক মডেলিং"
+      },
+      "status": "proposed",
+      "category": "digital",
+      "period": {
+        "en": "Proposal Stage — Not Yet Published",
+        "bn": "প্রস্তাবনা পর্যায় — এখনো প্রকাশিত হয়নি"
+      },
+      "summary": {
+        "en": "Early-stage undergraduate research concept evaluating urban e-rickshaw route patterns and traffic dynamics in Savar using field survey data, QGIS, and simulation workflows.",
+        "bn": "ফিল্ড ডেটা, QGIS এবং সিমুলেশন পদ্ধতি ব্যবহার করে সাভার এলাকার ই-রিকশা রুট প্যাটার্ন ও যানজট বিশ্লেষণের প্রাথমিক গবেষণা প্রস্তাবনা।"
+      },
+      "tools": [
+        "QGIS",
+        "Python",
+        "MATSim (Exploring)"
+      ],
+      "tags": [
+        "surveying_geotech",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 9,
+        "geotech": 4,
+        "general": 5
+      }
+    },
+    {
+      "id": "proj_proposed_halda",
+      "title": {
+        "en": "Proposed Study: Halda River Environmental & Climate Assessment",
+        "bn": "প্রস্তাবিত গবেষণা: হালদা নদীর পরিবেশগত ও জলবায়ু মূল্যায়ন"
+      },
+      "status": "proposed",
+      "category": "geotech_surveying",
+      "period": {
+        "en": "Proposal Stage — Not Yet Published",
+        "bn": "প্রস্তাবনা পর্যায় — এখনো প্রকাশিত হয়নি"
+      },
+      "summary": {
+        "en": "Candidate research concept exploring spatial riverine monitoring, water-quality factors, and climate adaptation indicators for Bangladesh's Halda River basin.",
+        "bn": "বাংলাদেশের হালদা নদী অববাহিকার পানির গুণমান, স্থানিক পর্যবেক্ষণ এবং জলবায়ু অভিযোজন সূচক নিয়ে প্রাথমিক গবেষণা ধারণা।"
+      },
+      "tools": [
+        "QGIS",
+        "Python",
+        "Environmental Analysis"
+      ],
+      "tags": [
+        "surveying_geotech",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 9,
+        "geotech": 3,
+        "general": 5
+      }
+    },
+    {
+      "id": "proj_draft_thesis",
+      "title": {
+        "en": "Upcoming BSc Thesis & Lab Investigation",
+        "bn": "আসন্ন বিএসসি থিসিস ও ল্যাব গবেষণা"
+      },
+      "status": "draft",
+      "category": "structural",
+      "period": {
+        "en": "2027 – 2028 (Template Slot)",
+        "bn": "২০২৭ – ২০২৮ (টেমপ্লেট স্লট)"
+      },
+      "summary": {
+        "en": "Reserved showcase card ready for upcoming senior-year thesis findings, CAD drawings, lab photographs, and final PDF report.",
+        "bn": "চূড়ান্ত বর্ষের থিসিস ফলাফল, CAD ড্রয়িং, ল্যাবের ছবি এবং রিপোর্ট যুক্ত করার জন্য সংরক্ষিত কার্ড।"
+      },
+      "tools": [
+        "LaTeX / Overleaf",
+        "AutoCAD",
+        "Lab Testing"
+      ],
+      "tags": [],
+      "priority": {
+        "academic": 99,
+        "structural": 99,
+        "geotech": 99,
+        "general": 99
+      }
+    }
+  ],
+  "leadership": [
+    {
+      "id": "lead_ric_gs",
+      "role": {
+        "en": "General Secretary",
+        "bn": "সাধারণ সম্পাদক"
+      },
+      "organization": {
+        "en": "Research and Innovation Club (RIC), UAP",
+        "bn": "রিসার্চ অ্যান্ড ইনোভেশন ক্লাব (RIC), UAP"
+      },
+      "period": {
+        "en": "Sep 2026 – Present",
+        "bn": "সেপ্টেম্বর ২০২৬ – বর্তমান"
+      },
+      "group": "leadership",
+      "detail": {
+        "en": "Leading executive coordination, research events, and club budgeting (overseeing BDT 82,942 in club budget documentation). Previously served as Patron (Jan–Sep 2026) and Executive Member (Aug 2025–Apr 2026).",
+        "bn": "ক্লাবের নির্বাহী সমন্বয়, গবেষণাভিত্তিক কার্যক্রম এবং বাজেট ব্যবস্থাপনা (৮২,৯৪২ টাকা বাজেট ডকুমেন্টেশন)। পূর্বে প্যাট্রন (জানু–সেপ্টে ২০২৬) এবং এক্সিকিউটিভ মেম্বার (আগস্ট ২০২৫–এপ্রিল ২০২৬) হিসেবে দায়িত্ব পালন।"
+      },
+      "tags": [
+        "leadership",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 2,
+        "geotech": 2,
+        "general": 1
+      }
+    },
+    {
+      "id": "lead_iwa_ywp",
+      "role": {
+        "en": "Media and Communications — Volunteer Lead",
+        "bn": "মিডিয়া ও কমিউনিকেশনস — ভলান্টিয়ার লিড"
+      },
+      "organization": {
+        "en": "IWA Young Water Professionals (YWP) Bangladesh",
+        "bn": "IWA ইয়ং ওয়াটার প্রফেশনালস (YWP) বাংলাদেশ"
+      },
+      "period": {
+        "en": "Mar 2026 – Present",
+        "bn": "মার্চ ২০২৬ – বর্তমান"
+      },
+      "group": "volunteering",
+      "detail": {
+        "en": "Co-organized the online webinar 'Hazard Games: Machine Learning–Assisted Climate Adaptation By and For the People' featuring MIT Principal Research Scientist Dr. Sai Ravela (Jun–Jul 2026).",
+        "bn": "MIT-এর প্রিন্সিপাল রিসার্চ সায়েন্টিস্ট ড. সাই রাভেলাকে নিয়ে 'Hazard Games: Machine Learning–Assisted Climate Adaptation By and For the People' শীর্ষক ওয়েবিনার সহ-আয়োজন (জুন–জুলাই ২০২৬)।"
+      },
+      "tags": [
+        "leadership",
+        "research_3dpc",
+        "surveying_geotech"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 4,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "lead_student_aid",
+      "role": {
+        "en": "Co-Leader (Junior Segment) & Former Mentor",
+        "bn": "কো-লিডার (জুনিয়র সেগমেন্ট) ও প্রাক্তন মেন্টর"
+      },
+      "organization": {
+        "en": "UAP CE Student Aid",
+        "bn": "UAP CE স্টুডেন্ট এইড"
+      },
+      "period": {
+        "en": "Co-Leader: Sep 2025 – Present · Mentor: Mar–Sep 2025",
+        "bn": "কো-লিডার: সেপ্টে ২০২৫ – বর্তমান · মেন্টর: মার্চ–সেপ্টে ২০২৫"
+      },
+      "group": "mentoring",
+      "detail": {
+        "en": "Leading peer-academic support sessions for junior civil engineering students, covering university teaching, problem-solving workshops, and team leadership.",
+        "bn": "জুনিয়র পুরকৌশল শিক্ষার্থীদের জন্য সহপাঠী-শিক্ষা সহায়তা, সমস্যা সমাধান কর্মশালা এবং দলগত নেতৃত্ব প্রদান।"
+      },
+      "tags": [
+        "leadership",
+        "scicomm"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 2,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "lead_sec_uap",
+      "role": {
+        "en": "Organizing Member (AutoCAD) & Former Executive Member",
+        "bn": "অর্গানাইজিং মেম্বার (AutoCAD) ও প্রাক্তন এক্সিকিউটিভ মেম্বার"
+      },
+      "organization": {
+        "en": "Structural Engineering Club (SEC), UAP",
+        "bn": "স্ট্রাকচারাল ইঞ্জিনিয়ারিং ক্লাব (SEC), UAP"
+      },
+      "period": {
+        "en": "Feb 2026 – Present · Prev: Aug 2025 – Feb 2026",
+        "bn": "ফেব্রু ২০২৬ – বর্তমান · পূর্ববর্তী: আগস্ট ২০২৫ – ফেব্রু ২০২৬"
+      },
+      "group": "leadership",
+      "detail": {
+        "en": "Supporting AutoCAD training sessions, Build & Break structural competitions, and technical seminars. Also served as Project Coordinator in Spring 2025.",
+        "bn": "AutoCAD প্রশিক্ষণ সেশন, Build & Break স্ট্রাকচারাল প্রতিযোগিতা এবং কারিগরি সেমিনার সমন্বয়। স্প্রিং ২০২৫-এ প্রজেক্ট কো-অর্ডিনেটর হিসেবেও কাজ করেছি।"
+      },
+      "tags": [
+        "leadership",
+        "cad_docs",
+        "competitions"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 1,
+        "geotech": 3,
+        "general": 2
+      }
+    },
+    {
+      "id": "lead_gec_uap",
+      "role": {
+        "en": "Coordinator (Project)",
+        "bn": "কো-অর্ডিনেটর (প্রজেক্ট)"
+      },
+      "organization": {
+        "en": "Geotechnical Engineering Club, UAP",
+        "bn": "জিওটেকনিক্যাল ইঞ্জিনিয়ারিং ক্লাব, UAP"
+      },
+      "period": {
+        "en": "Aug 2025 – Feb 2026",
+        "bn": "আগস্ট ২০২৫ – ফেব্রুয়ারি ২০২৬"
+      },
+      "group": "leadership",
+      "detail": {
+        "en": "Coordinated student-led geotechnical club initiatives and activities within the Department of Civil Engineering at UAP.",
+        "bn": "UAP পুরকৌশল বিভাগের অধীনে জিওটেকনিক্যাল ক্লাবের বিভিন্ন প্রজেক্ট ও কার্যক্রম সমন্বয় করেছি।"
+      },
+      "tags": [
+        "leadership",
+        "surveying_geotech"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 3,
+        "geotech": 1,
+        "general": 3
+      }
+    },
+    {
+      "id": "lead_exglorians",
+      "role": {
+        "en": "Joint Secretary",
+        "bn": "যুগ্ম সম্পাদক"
+      },
+      "organization": {
+        "en": "Ex-Glorians (SCMGSC Alumni Association)",
+        "bn": "এক্স-গ্লোরিয়ানস (SCMGSC অ্যালামনাই অ্যাসোসিয়েশন)"
+      },
+      "period": {
+        "en": "Dec 2024 – Present",
+        "bn": "ডিসেম্বর ২০২৪ – বর্তমান"
+      },
+      "group": "leadership",
+      "detail": {
+        "en": "Serving the Savar Cantonment Morning Glory School & College alumni network; Pioneer Member & Executive in the Program Directorate for Grand Reunion 1.0 (Dec 25, 2025, recognized Aug 2026).",
+        "bn": "সাভার ক্যান্টনমেন্ট মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ অ্যালামনাই অ্যাসোসিয়েশনের কার্যক্রম পরিচালনা; গ্র্যান্ড রিইউনিয়ন ১.০ (২৫ ডিসেম্বর ২০২৫)-এর প্রোগ্রাম ডিরেক্টরেট এক্সিকিউটিভ ও পায়োনিয়ার মেম্বার।"
+      },
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 4,
+        "geotech": 4,
+        "general": 1
+      }
+    },
+    {
+      "id": "lead_nirman",
+      "role": {
+        "en": "Co-Founder & Educational Creator",
+        "bn": "সহ-প্রতিষ্ঠাতা ও কনটেন্ট ক্রিয়েটর"
+      },
+      "organization": {
+        "en": "নির্মাণ (@nirman-edu, YouTube)",
+        "bn": "নির্মাণ (@nirman-edu, ইউটিউব)"
+      },
+      "period": {
+        "en": "Ongoing",
+        "bn": "চলমান"
+      },
+      "group": "scicomm",
+      "detail": {
+        "en": "Producing Bangla educational explainer videos covering civil engineering and technical topics with scripted narration and SRT subtitles.",
+        "bn": "স্ক্রিপ্টেড ভয়েসওভার ও SRT সাবটাইটেলসহ বাংলায় পুরকৌশল ও কারিগরি শিক্ষামূলক ব্যাখ্যামূলক ভিডিও নির্মাণ।"
+      },
+      "tags": [
+        "scicomm",
+        "leadership"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 4,
+        "geotech": 4,
+        "general": 2
+      }
+    },
+    {
+      "id": "lead_igc",
+      "role": {
+        "en": "Sub-Executive Member",
+        "bn": "সাব-এক্সিকিউটিভ মেম্বার"
+      },
+      "organization": {
+        "en": "Indoor Games Club, UAP",
+        "bn": "ইনডোর গেমস ক্লাব, UAP"
+      },
+      "period": {
+        "en": "Jul 2025 – Present",
+        "bn": "জুলাই ২০২৫ – বর্তমান"
+      },
+      "group": "volunteering",
+      "detail": {
+        "en": "Supporting inter-department campus sports events, club fairs, and tournament operations at UAP.",
+        "bn": "আন্তঃবিভাগীয় ইনডোর ক্রীড়া প্রতিযোগিতা, ক্লাব ফেয়ার এবং টুর্নামেন্ট পরিচালনায় সহায়তা।"
+      },
+      "tags": [
+        "sports",
+        "leadership"
+      ],
+      "priority": {
+        "academic": 7,
+        "structural": 6,
+        "geotech": 6,
+        "general": 4
+      }
+    },
+    {
+      "id": "lead_ric_early",
+      "role": {
+        "en": "Patron & Former Executive Member",
+        "bn": "প্যাট্রন ও প্রাক্তন এক্সিকিউটিভ মেম্বার"
+      },
+      "organization": {
+        "en": "Research and Innovation Club (RIC), UAP",
+        "bn": "রিসার্চ অ্যান্ড ইনোভেশন ক্লাব (RIC), UAP"
+      },
+      "period": {
+        "en": "Patron: Jan–Sep 2026 · Exec: Aug 2025–Apr 2026",
+        "bn": "প্যাট্রন: জানু–সেপ্টে ২০২৬ · এক্সিকিউটিভ: আগস্ট ২০২৫–এপ্রিল ২০২৬"
+      },
+      "group": "leadership",
+      "detail": {
+        "en": "Progressive leadership track prior to election as General Secretary in September 2026.",
+        "bn": "সেপ্টেম্বর ২০২৬-এ সাধারণ সম্পাদক নির্বাচিত হওয়ার পূর্ববর্তী নেতৃত্বের ধারাবাহিকতা।"
+      },
+      "tags": [
+        "leadership",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 8,
+        "structural": 8,
+        "geotech": 8,
+        "general": 8
+      }
+    },
+    {
+      "id": "lead_mgsc_prefect",
+      "role": {
+        "en": "Assistant College Prefect",
+        "bn": "অ্যাসিস্ট্যান্ট কলেজ প্রিফেক্ট"
+      },
+      "organization": {
+        "en": "Savar Cantonment Morning Glory School & College",
+        "bn": "সাভার ক্যান্টনমেন্ট মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ"
+      },
+      "period": {
+        "en": "Mar 2022 – Aug 2023",
+        "bn": "মার্চ ২০২২ – আগস্ট ২০২৩"
+      },
+      "group": "school",
+      "detail": {
+        "en": "Student governance and discipline representation during HSC years at Savar Cantonment.",
+        "bn": "উচ্চ মাধ্যমিক অধ্যয়নকালে শিক্ষার্থী প্রতিনিধি ও শৃঙ্খলা রক্ষায় নেতৃত্ব।"
+      },
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 9,
+        "structural": 9,
+        "geotech": 9,
+        "general": 5
+      }
+    },
+    {
+      "id": "lead_mgsc_spl",
+      "role": {
+        "en": "Senior Patrol Leader",
+        "bn": "সিনিয়র প্যাট্রোল লিডার"
+      },
+      "organization": {
+        "en": "Savar Cantonment Morning Glory School & College (Scouts)",
+        "bn": "সাভার ক্যান্টনমেন্ট মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ (স্কাউটস)"
+      },
+      "period": {
+        "en": "Jan 2019 – Dec 2021",
+        "bn": "জানুয়ারি ২০১৯ – ডিসেম্বর ২০২১"
+      },
+      "group": "school",
+      "detail": {
+        "en": "Recognized with Best Team Award, Best of the Best Award, and Principal's Certificate of Appreciation.",
+        "bn": "বেস্ট টিম অ্যাওয়ার্ড, বেস্ট অব দ্য বেস্ট অ্যাওয়ার্ড এবং অধ্যক্ষের প্রশংসাপত্রে ভূষিত।"
+      },
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 10,
+        "structural": 10,
+        "geotech": 10,
+        "general": 6
+      }
+    },
+    {
+      "id": "lead_mgsc_sports",
+      "role": {
+        "en": "Sports Captain",
+        "bn": "স্পোর্টস ক্যাপ্টেন"
+      },
+      "organization": {
+        "en": "Savar Cantonment Morning Glory School & College",
+        "bn": "সাভার ক্যান্টনমেন্ট মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ"
+      },
+      "period": {
+        "en": "Jan 2019 – Mar 2020",
+        "bn": "জানুয়ারি ২০১৯ – মার্চ ২০২০"
+      },
+      "group": "school",
+      "detail": {
+        "en": "Led annual school sports coordination and house athletic events.",
+        "bn": "বার্ষিক ক্রীড়া প্রতিযোগিতা ও হাউজ অ্যাথলেটিক কার্যক্রমে নেতৃত্ব।"
+      },
+      "tags": [
+        "sports"
+      ],
+      "priority": {
+        "academic": 11,
+        "structural": 11,
+        "geotech": 11,
+        "general": 7
+      }
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert_overleaf",
+      "title": {
+        "en": "Mastering Overleaf & LaTeX for Engineering Research and Thesis Writing",
+        "bn": "মাস্টারিং ওভারলিফ ও LaTeX (গবেষণা ও থিসিস রাইটিং)"
+      },
+      "category": "Academic",
+      "issuer": {
+        "en": "LearnLab",
+        "bn": "LearnLab"
+      },
+      "date": "Jul 25, 2026 (Issued Aug 1, 2026)",
+      "credentialId": "CDS2601004",
+      "detail": "3-hour seminar · Verified Active & Valid",
+      "signatory": "Wamea Raisa Khan, SEng (Director) & Md. Nazmul Alam, SEng, PEng, PMP (Advisor)",
+      "driveUrl": "https://drive.google.com/file/d/1s34Z77VQxmOSA4MzwPrr5rBfhAVT5LNP/view?usp=drivesdk",
+      "verifyUrl": "https://www.learnlab.com.bd/verify-certificate?certNumber=CDS2601004",
+      "previewImage": null,
+      "featured": true,
+      "tags": [
+        "cad_docs",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 2,
+        "geotech": 2,
+        "general": 1
+      }
+    },
+    {
+      "id": "cert_learnlab_intern",
+      "title": {
+        "en": "Certificate of Internship — LearnLab",
+        "bn": "ইন্টার্নশিপ সার্টিফিকেট — LearnLab"
+      },
+      "category": "Academic",
+      "issuer": {
+        "en": "LearnLab",
+        "bn": "LearnLab"
+      },
+      "date": "Jun 24 – Jul 23, 2026",
+      "credentialId": "IP2602002",
+      "detail": "30-day engineering internship covering reports, formulas & structural drawings",
+      "signatory": "Wamea Raisa Khan, SEng (Director)",
+      "driveUrl": "https://drive.google.com/file/d/1fUgAvd8h8dxhVHLOpCOCtDFfPqgZj6Os/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "featured": true,
+      "tags": [
+        "cad_docs",
+        "research_3dpc",
+        "mix_design",
+        "surveying_geotech"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 1,
+        "geotech": 1,
+        "general": 1
+      }
+    },
+    {
+      "id": "cert_build_break",
+      "title": {
+        "en": "Build & Break Truss Contest — 1st Runners Up (Team Load Bearers)",
+        "bn": "Build & Break ট্রাস কনটেস্ট — ১ম রানার্স আপ (Team Load Bearers)"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Structural Engineering Club, UAP",
+        "bn": "স্ট্রাকচারাল ইঞ্জিনিয়ারিং ক্লাব, UAP"
+      },
+      "date": "Spring 2025",
+      "credentialId": "2nd Place",
+      "detail": "Team Load Bearers · Faculty Advisors: Dr. Jahidul Islam & Moriom Akter",
+      "driveUrl": "https://drive.google.com/file/d/1M3h0nA7HOXU5E_EdVXVhZ8murjK9L9LA/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "featured": true,
+      "tags": [
+        "competitions",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 1,
+        "geotech": 3,
+        "general": 2
+      }
+    },
+    {
+      "id": "cert_ce206_presenter",
+      "title": {
+        "en": "CE-206 Best Presenter Award",
+        "bn": "CE-206 বেস্ট প্রেজেন্টার অ্যাওয়ার্ড"
+      },
+      "category": "Academic",
+      "issuer": {
+        "en": "University of Asia Pacific",
+        "bn": "ইউনিভার্সিটি অব এশিয়া প্যাসিফিক"
+      },
+      "date": "May 18, 2026",
+      "credentialId": "Best Presenter",
+      "detail": "Computer Programming Lab presentation award (Farheen Siddique, UAP)",
+      "driveUrl": "https://drive.google.com/file/d/1S77QGZAxGaraPy693r__c4W2046BsGmr/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "featured": true,
+      "tags": [
+        "competitions",
+        "cad_docs",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 3,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "cert_vc_list",
+      "title": {
+        "en": "Vice Chancellor's Honour List (Fall 2024, 1-2)",
+        "bn": "ভাইস চ্যান্সেলরস অনার লিস্ট (ফল ২০২৪, ১-২)"
+      },
+      "category": "Academic",
+      "issuer": {
+        "en": "University of Asia Pacific",
+        "bn": "ইউনিভার্সিটি অব এশিয়া প্যাসিফিক"
+      },
+      "date": "Oct 14, 2025",
+      "credentialId": "VC Honour List",
+      "detail": "Recognized for outstanding academic excellence in Fall 2024",
+      "driveUrl": "https://drive.google.com/file/d/1jntmOTYGaZWvnuCeKyMwbf0QnY1Q7cTU/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "featured": true,
+      "tags": [
+        "research_3dpc",
+        "competitions"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 2,
+        "geotech": 2,
+        "general": 1
+      }
+    },
+    {
+      "id": "cert_autocad",
+      "title": {
+        "en": "AutoCAD Drawings & Detailing Seminar",
+        "bn": "AutoCAD ড্রয়িং ও ডিটেইলিং সেমিনার"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Structural Engineering Club, UAP",
+        "bn": "স্ট্রাকচারাল ইঞ্জিনিয়ারিং ক্লাব, UAP"
+      },
+      "date": "Aug 4, 2025",
+      "credentialId": null,
+      "detail": "2-hour seminar instructed by Saidur Rahaman",
+      "driveUrl": "https://drive.google.com/file/d/1Qhq2Yn2Dov9W1qNtrW7Dw1cNB5p0APLp/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "featured": true,
+      "tags": [
+        "cad_docs"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 1,
+        "geotech": 2,
+        "general": 3
+      }
+    },
+    {
+      "id": "cert_geotech_club",
+      "title": {
+        "en": "Geotechnical Engineering Club Achievement",
+        "bn": "জিওটেকনিক্যাল ইঞ্জিনিয়ারিং ক্লাব সম্মাননা"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Dept. of Civil Engineering, UAP",
+        "bn": "পুরকৌশল বিভাগ, UAP"
+      },
+      "date": "2026",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1npAz9PERstgGosDD0Ryf3sQjNKW99kn4/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "surveying_geotech",
+        "leadership"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 4,
+        "geotech": 1,
+        "general": 3
+      }
+    },
+    {
+      "id": "cert_boq",
+      "title": {
+        "en": "BOQ Seminar — Bill of Quantity",
+        "bn": "BOQ সেমিনার — বিল অব কোয়ান্টিটি"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Structural Engineering Club, UAP",
+        "bn": "স্ট্রাকচারাল ইঞ্জিনিয়ারিং ক্লাব, UAP"
+      },
+      "date": "Aug 22, 2025",
+      "credentialId": null,
+      "detail": "Instructed by Saidur Rahaman",
+      "driveUrl": "https://drive.google.com/file/d/1yI9gkw3m3Vm2JtB1zrWcgOhoq4HxC0qv/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "cad_docs",
+        "mix_design"
+      ],
+      "priority": {
+        "academic": 5,
+        "structural": 2,
+        "geotech": 2,
+        "general": 3
+      }
+    },
+    {
+      "id": "cert_cennovation_drafting",
+      "title": {
+        "en": "CENNOVATION 2025 — Drafting Contest",
+        "bn": "CENNOVATION 2025 — ড্রাফটিং কনটেস্ট"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Dept. of CEE, Islamic University of Technology (IUT)",
+        "bn": "সিইই বিভাগ, ইসলামিক ইউনিভার্সিটি অব টেকনোলজি (IUT)"
+      },
+      "date": "Jul 2025",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1mc38Yln2qW_5C77vPHeXbih70pgivM9F/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "competitions",
+        "cad_docs"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 2,
+        "geotech": 4,
+        "general": 3
+      }
+    },
+    {
+      "id": "cert_cennovation_truss",
+      "title": {
+        "en": "CENNOVATION 2025 — Game of Trusses",
+        "bn": "CENNOVATION 2025 — গেম অব ট্রাসেস"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Dept. of CEE, Islamic University of Technology (IUT)",
+        "bn": "সিইই বিভাগ, ইসলামিক ইউনিভার্সিটি অব টেকনোলজি (IUT)"
+      },
+      "date": "Jul 2025",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1cuXotEoO5SI4P4dPpnRZiIL7tJfJHkXi/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "competitions"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 2,
+        "geotech": 4,
+        "general": 3
+      }
+    },
+    {
+      "id": "cert_learnlab_career",
+      "title": {
+        "en": "LearnLab Career Pathways for Civil Engineers",
+        "bn": "LearnLab ক্যারিয়ার পাথওয়েজ ফর সিভিল ইঞ্জিনিয়ার্স"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "LearnLab",
+        "bn": "LearnLab"
+      },
+      "date": "Jul 12, 2025",
+      "credentialId": "CD2501045",
+      "detail": "3-hour career pathways seminar",
+      "driveUrl": "https://drive.google.com/file/d/1xS02y4s49t8fLsXJ9IL692bRhFEboELC/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "cad_docs"
+      ],
+      "priority": {
+        "academic": 5,
+        "structural": 3,
+        "geotech": 3,
+        "general": 3
+      }
+    },
+    {
+      "id": "cert_tt_champion",
+      "title": {
+        "en": "Champion (Male Singles, Table Tennis) — UAP Indoor Games Tournament",
+        "bn": "চ্যাম্পিয়ন (পুরুষ একক, টেবিল টেনিস) — UAP ইনডোর গেমস টুর্নামেন্ট"
+      },
+      "category": "Sports",
+      "issuer": {
+        "en": "UAP Indoor Games Club",
+        "bn": "UAP ইনডোর গেমস ক্লাব"
+      },
+      "date": "Spring 2026 (Issued Oct 11, 2026)",
+      "credentialId": "Champion",
+      "detail": "Preview upload pending",
+      "driveUrl": null,
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "sports"
+      ],
+      "priority": {
+        "academic": 8,
+        "structural": 8,
+        "geotech": 8,
+        "general": 4
+      }
+    },
+    {
+      "id": "cert_revit",
+      "title": {
+        "en": "Revit Architecture Workshop",
+        "bn": "Revit Architecture কর্মশালা"
+      },
+      "category": "Engineering",
+      "issuer": {
+        "en": "Training Provider (Details Pending)",
+        "bn": "প্রশিক্ষণ প্রতিষ্ঠান (তথ্য সংযুক্ত হবে)"
+      },
+      "date": "Pending",
+      "credentialId": null,
+      "detail": "Certificate file & exact issue date to be added",
+      "driveUrl": null,
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "cad_docs"
+      ],
+      "priority": {
+        "academic": 6,
+        "structural": 3,
+        "geotech": 5,
+        "general": 5
+      }
+    },
+    {
+      "id": "cert_iwa_webinar",
+      "title": {
+        "en": "Hazard Games: ML-Assisted Climate Adaptation Webinar",
+        "bn": "হ্যাজার্ড গেমস: এমএল-সহায়তায় জলবায়ু অভিযোজন ওয়েবিনার"
+      },
+      "category": "Academic",
+      "issuer": {
+        "en": "IWA YWP Bangladesh Chapter",
+        "bn": "IWA YWP বাংলাদেশ চ্যাপ্টার"
+      },
+      "date": "Jul 2026",
+      "credentialId": null,
+      "detail": "Co-organized featuring MIT's Dr. Sai Ravela · Certificate file pending",
+      "driveUrl": null,
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "research_3dpc",
+        "surveying_geotech",
+        "leadership"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 6,
+        "geotech": 3,
+        "general": 4
+      }
+    },
+    {
+      "id": "cert_jci",
+      "title": {
+        "en": "The Ace Talks: Leadership Masterclass",
+        "bn": "দ্য এস টকস: লিডারশিপ মাস্টারক্লাস"
+      },
+      "category": "Leadership",
+      "issuer": {
+        "en": "JCI Dhaka Ace",
+        "bn": "জেসিআই ঢাকা এস"
+      },
+      "date": "Jul 11, 2025",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1UjqnobuIgMbgrDpXhExWbw7QFfP68OF1/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 6,
+        "structural": 5,
+        "geotech": 5,
+        "general": 4
+      }
+    },
+    {
+      "id": "cert_dunmun",
+      "title": {
+        "en": "DUNMUN 2019 — Delegate of Turkey (SPECPOL)",
+        "bn": "DUNMUN 2019 — তুরস্কের প্রতিনিধি (SPECPOL)"
+      },
+      "category": "Leadership",
+      "issuer": {
+        "en": "Dhaka University Model UN Association",
+        "bn": "ঢাকা বিশ্ববিদ্যালয় মডেল ইউএন অ্যাসোসিয়েশন"
+      },
+      "date": "2019",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1hEsYsncpxyeaWONfNWX40Tl0BcrLtrET/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership",
+        "scicomm"
+      ],
+      "priority": {
+        "academic": 7,
+        "structural": 7,
+        "geotech": 7,
+        "general": 5
+      }
+    },
+    {
+      "id": "cert_dimun",
+      "title": {
+        "en": "Daffodil IMUN 2020 — Delegate (UNNC)",
+        "bn": "ড্যাফোডিল আইএমইউএন ২০২০ — প্রতিনিধি (UNNC)"
+      },
+      "category": "Leadership",
+      "issuer": {
+        "en": "DIU Model UN Association",
+        "bn": "ডিআইইউ মডেল ইউএন অ্যাসোসিয়েশন"
+      },
+      "date": "Jan 2–5, 2020",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1u-3Y3ZEOswsmPJZ-Ju_TxB0NVCL-qrAA/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership",
+        "scicomm"
+      ],
+      "priority": {
+        "academic": 7,
+        "structural": 7,
+        "geotech": 7,
+        "general": 5
+      }
+    },
+    {
+      "id": "cert_wall_mag",
+      "title": {
+        "en": "MGSC Inter-House Wall Magazine — 1st Position",
+        "bn": "এমজিএসসি আন্তঃহাউজ দেয়ালিকা — ১ম স্থান"
+      },
+      "category": "Leadership",
+      "issuer": {
+        "en": "Morning Glory School & College",
+        "bn": "মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ"
+      },
+      "date": "2022",
+      "credentialId": "1st Position",
+      "driveUrl": "https://drive.google.com/file/d/1RhpCyEuqbouOjHaPcQ6G-AQ003Eyp_7p/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "scicomm",
+        "competitions"
+      ],
+      "priority": {
+        "academic": 8,
+        "structural": 8,
+        "geotech": 8,
+        "general": 5
+      }
+    },
+    {
+      "id": "cert_scout_gpa5",
+      "title": {
+        "en": "Bangladesh Scouts SSC GPA-5 Appreciation",
+        "bn": "বাংলাদেশ স্কাউটস এসএসসি জিপিএ-৫ সম্মাননা"
+      },
+      "category": "Academic",
+      "issuer": {
+        "en": "Bangladesh Scouts",
+        "bn": "বাংলাদেশ স্কাউটস"
+      },
+      "date": "Issued Jun 19, 2022",
+      "credentialId": "GPA-5",
+      "driveUrl": "https://drive.google.com/file/d/1oJncqeoxFjhPScmMYdR7YFlcJ_54CBXc/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 7,
+        "structural": 8,
+        "geotech": 8,
+        "general": 5
+      }
+    },
+    {
+      "id": "cert_scout_jamboree",
+      "title": {
+        "en": "10th Bangladesh & 3rd SAANSO Scout Jamboree",
+        "bn": "১০ম বাংলাদেশ ও ৩য় স্যানসো স্কাউট জাম্বুরি"
+      },
+      "category": "Scouting",
+      "issuer": {
+        "en": "Bangladesh Scouts (Gazipur)",
+        "bn": "বাংলাদেশ স্কাউটস (গাজীপুর)"
+      },
+      "date": "Mar 2019",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1JNvjA4fkjR7nP5LV-ewvzRwUBB4qEBtM/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 9,
+        "structural": 9,
+        "geotech": 9,
+        "general": 6
+      }
+    },
+    {
+      "id": "cert_scout_teknaf",
+      "title": {
+        "en": "2nd Community Based Scout Camp (Teknaf)",
+        "bn": "২য় কমিউনিটি বেসড স্কাউট ক্যাম্প (টেকনাফ)"
+      },
+      "category": "Scouting",
+      "issuer": {
+        "en": "Paxhill Open Scout Group",
+        "bn": "প্যাক্সহিল ওপেন স্কাউট গ্রুপ"
+      },
+      "date": "Feb 2020",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1lgAptjX6sadd7XGVpnYi1gLeQHxFHmTA/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 9,
+        "structural": 9,
+        "geotech": 9,
+        "general": 6
+      }
+    },
+    {
+      "id": "cert_scout_reg",
+      "title": {
+        "en": "14th Regional Scout Sammabesh (Dhaka)",
+        "bn": "১৪তম আঞ্চলিক স্কাউট সমাবেশ (ঢাকা)"
+      },
+      "category": "Scouting",
+      "issuer": {
+        "en": "Bangladesh Scouts",
+        "bn": "বাংলাদেশ স্কাউটস"
+      },
+      "date": "Feb 2018",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1jIV9VMEnpeeHKov0k556wHsWVkiFTgdy/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 10,
+        "structural": 10,
+        "geotech": 10,
+        "general": 7
+      }
+    },
+    {
+      "id": "cert_scout_dist",
+      "title": {
+        "en": "5th Dhaka District Scout Sammabesh",
+        "bn": "৫ম ঢাকা জেলা স্কাউট সমাবেশ"
+      },
+      "category": "Scouting",
+      "issuer": {
+        "en": "Bangladesh Scouts, Savar",
+        "bn": "বাংলাদেশ স্কাউটস, সাভার"
+      },
+      "date": "Jan 2018",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1Jw_ZfKFq1I6ftLTQTLrMsioJERtnS1Nh/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 10,
+        "structural": 10,
+        "geotech": 10,
+        "general": 7
+      }
+    },
+    {
+      "id": "cert_scout_mgsc",
+      "title": {
+        "en": "MGSC 1st Scout Campaign 2017",
+        "bn": "এমজিএসসি ১ম স্কাউট ক্যাম্পেইন ২০১৭"
+      },
+      "category": "Scouting",
+      "issuer": {
+        "en": "Morning Glory School & College",
+        "bn": "মর্নিং গ্লোরি স্কুল অ্যান্ড কলেজ"
+      },
+      "date": "Mar 2017",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1qq5ABk4ERZ3jhz2lDacoq25hQoySAuJu/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "leadership"
+      ],
+      "priority": {
+        "academic": 11,
+        "structural": 11,
+        "geotech": 11,
+        "general": 8
+      }
+    },
+    {
+      "id": "cert_handball",
+      "title": {
+        "en": "Dhaka District Inter-College Handball Champion",
+        "bn": "ঢাকা জেলা আন্তঃকলেজ হ্যান্ডবল চ্যাম্পিয়ন"
+      },
+      "category": "Sports",
+      "issuer": {
+        "en": "Dhaka Education Board",
+        "bn": "ঢাকা শিক্ষা বোর্ড"
+      },
+      "date": "2022–23",
+      "credentialId": "Champion",
+      "driveUrl": "https://drive.google.com/file/d/1MskNDNnZxtPxCIUCaaGU4H1hoTdZ77mb/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "sports"
+      ],
+      "priority": {
+        "academic": 9,
+        "structural": 9,
+        "geotech": 9,
+        "general": 5
+      }
+    },
+    {
+      "id": "cert_summer_dist",
+      "title": {
+        "en": "45th Summer Sports (Dhaka District)",
+        "bn": "৪৫তম গ্রীষ্মকালীন ক্রীড়া প্রতিযোগিতা (ঢাকা জেলা)"
+      },
+      "category": "Sports",
+      "issuer": {
+        "en": "National School Sports Assoc.",
+        "bn": "জাতীয় স্কুল ক্রীড়া সমিতি"
+      },
+      "date": "Aug 27, 2016",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/1cPlgqW7h91acFvBL7Q2Pkyru0Gpfuxhy/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "sports"
+      ],
+      "priority": {
+        "academic": 12,
+        "structural": 12,
+        "geotech": 12,
+        "general": 9
+      }
+    },
+    {
+      "id": "cert_summer_upz",
+      "title": {
+        "en": "45th Summer Sports (Savar Upazila)",
+        "bn": "৪৫তম গ্রীষ্মকালীন ক্রীড়া প্রতিযোগিতা (সাভার উপজেলা)"
+      },
+      "category": "Sports",
+      "issuer": {
+        "en": "National School Sports Assoc.",
+        "bn": "জাতীয় স্কুল ক্রীড়া সমিতি"
+      },
+      "date": "Aug 24, 2016",
+      "credentialId": null,
+      "driveUrl": "https://drive.google.com/file/d/13fFm1uoAUmL0pNzhn2TBMu7z_8BjKb42/view?usp=drivesdk",
+      "verifyUrl": null,
+      "previewImage": null,
+      "tags": [
+        "sports"
+      ],
+      "priority": {
+        "academic": 12,
+        "structural": 12,
+        "geotech": 12,
+        "general": 9
+      }
+    }
+  ],
+  "skills": {
+    "engineering": [
+      {
+        "en": "Concrete Mix Design & Lab Testing",
+        "bn": "কংক্রিট মিক্স ডিজাইন ও ল্যাব টেস্টিং"
+      },
+      {
+        "en": "Structural Drawing Interpretation",
+        "bn": "স্ট্রাকচারাল ড্রয়িং বিশ্লেষণ"
+      },
+      {
+        "en": "Surveying (Theodolite, EDM, Contouring)",
+        "bn": "সার্ভেয়িং (থিওডোলাইট, ইডিএম, কনট্যুরিং)"
+      },
+      {
+        "en": "Bill of Quantity (BOQ) Fundamentals",
+        "bn": "বিল অব কোয়ান্টিটি (BOQ) মৌলিক ধারণা"
+      }
+    ],
+    "software": [
+      "AutoCAD",
+      "Revit Architecture",
+      "LaTeX / Overleaf",
+      "Python",
+      "QGIS",
+      "MATSim",
+      "MS Excel & Word"
+    ],
+    "communication": [
+      {
+        "en": "Technical Typesetting & Research Formatting",
+        "bn": "টেকনিক্যাল টাইপসেটিং ও গবেষণা ফরম্যাটিং"
+      },
+      {
+        "en": "Bangla & English Science Storytelling",
+        "bn": "বাংলা ও ইংরেজি বিজ্ঞান উপস্থাপনা"
+      },
+      {
+        "en": "Event, Team & Alumni Coordination",
+        "bn": "ইভেন্ট, টিম ও অ্যালামনাই সমন্বয়"
+      }
+    ]
+  },
+  "publications": []
+}
