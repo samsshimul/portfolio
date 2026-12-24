@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { TrussMonogram, LinkedInIcon, GitHubIcon, YouTubeIcon } from "@/components/BrandIcons";
+import { LinkedInIcon, GitHubIcon, YouTubeIcon } from "@/components/BrandIcons";
 import { portfolioData } from "@/lib/data";
 import { useApp } from "@/components/providers";
 import { UI_COPY, pick } from "@/data/translations";
@@ -16,7 +16,7 @@ export function Footer() {
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
             <div className="flex items-center gap-2 text-[var(--accent-navy)]">
-              <TrussMonogram className="h-6 w-6" />
+              <img src="/images/profile-avatar.webp" alt={pick(portfolioData.profile.name, lang)} className="h-8 w-8 rounded-full border border-[var(--accent-steel)] object-cover object-top" />
               <span className="font-serif text-base font-semibold text-[var(--text-primary)]">
                 {pick(portfolioData.profile.name, lang)}
               </span>

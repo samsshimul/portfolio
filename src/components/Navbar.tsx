@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTheme } from "next-themes";
 import { Menu, Monitor, Moon, Sun, X } from "lucide-react";
-import { TrussMonogram } from "@/components/BrandIcons";
+
 import { useApp } from "@/components/providers";
 import { portfolioData } from "@/lib/data";
 import { UI_COPY, pick } from "@/data/translations";
@@ -62,7 +62,7 @@ export function Navbar() {
           href="/"
           className="flex shrink-0 items-center gap-2.5 text-[var(--accent-navy)] transition-opacity hover:opacity-80"
         >
-          <TrussMonogram className="h-7 w-7" />
+          <img src="/images/profile-avatar.webp" alt={pick(portfolioData.profile.name, lang)} className="h-9 w-9 rounded-full border border-[var(--accent-steel)] object-cover object-top" />
           <span className="font-serif text-base font-semibold tracking-tight text-[var(--text-primary)] sm:text-lg">
             {pick(portfolioData.profile.name, lang)}
           </span>

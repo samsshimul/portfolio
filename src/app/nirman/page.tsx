@@ -54,6 +54,12 @@ export default function NirmanPage() {
             <YouTubeIcon className="h-4 w-4 text-red-600 dark:text-red-400" />
             <span>{portfolioData.profile.youtube.handle}</span>
           </div>
+          <div className="mt-4 mb-2">
+            <a href={portfolioData.profile.youtube.url} target="_blank" rel="noopener noreferrer" className="inline-flex flex-col items-center rounded-2xl border border-[var(--border-strong)] bg-white p-4 shadow-sm hover:border-[#F05820]">
+              <img src="/images/nirman-logo.png" alt="নির্মাণ লোগো" className="h-28 w-auto object-contain" />
+              <span className="mt-1.5 font-mono text-[11px] font-semibold text-[#F05820]">YouTube @nirman-edu ↗</span>
+            </a>
+          </div>
           <h1 className="mt-3 font-[var(--font-bn)] text-4xl font-bold text-[var(--text-primary)] sm:text-5xl">
             {portfolioData.profile.youtube.name}
           </h1>

@@ -167,6 +167,38 @@ export default function AcademicsPage() {
           </div>
         </section>
 
+        
+        {/* 3x Vice Chancellor's Honour List Ceremony Gallery */}
+        <section className="mt-8 rounded-2xl border border-[var(--border-grid)] bg-[var(--bg-surface)]/85 p-6 backdrop-blur-sm">
+          <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent-steel)]">
+            <Award className="h-4 w-4" />
+            <span>Vice Chancellor&apos;s Honour List Ceremonies</span>
+          </div>
+          <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            {(portfolioData as unknown as { vcCeremonyPhotos?: Array<{ id: string; title: { en: string; bn: string }; image: string; driveUrl: string }> }).vcCeremonyPhotos?.map((photo) => (
+              <a
+                key={photo.id}
+                href={photo.driveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group overflow-hidden rounded-xl border border-[var(--border-grid)] bg-[var(--bg-canvas)] transition-colors hover:border-[var(--accent-steel)]"
+              >
+                <div className="aspect-[4/3] overflow-hidden">
+                  <img
+                    src={photo.image}
+                    alt={pick(photo.title, lang)}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-3 text-xs font-medium text-[var(--text-primary)]">
+                  {pick(photo.title, lang)}
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+
         {/* Prior Education */}
         <section className="mt-8">
           <div className="mb-4 flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">

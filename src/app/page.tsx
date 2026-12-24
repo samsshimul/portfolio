@@ -430,14 +430,21 @@ export default function HomePage() {
               </div>
             </div>
             <div className="flex justify-center md:col-span-4 md:justify-end">
-              <div className="flex h-36 w-full max-w-[260px] flex-col items-center justify-center rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-canvas)]/90 p-6 text-center">
-                <div className="font-[var(--font-bn)] text-4xl font-bold text-[var(--accent-navy)]">
-                  নির্মাণ
-                </div>
-                <div className="mt-2 font-mono text-xs text-[var(--text-muted)]">
-                  Bangla Engineering Explainers
-                </div>
-              </div>
+              <a
+                href={portfolioData.profile.youtube.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex w-full max-w-[260px] flex-col items-center justify-center rounded-2xl border border-[var(--border-strong)] bg-white p-5 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#F05820]"
+              >
+                <img
+                  src="/images/nirman-logo.png"
+                  alt="নির্মাণ — Bangla Engineering Explainers"
+                  className="h-32 w-auto object-contain"
+                />
+                <span className="mt-2 font-mono text-[11px] font-semibold text-[#F05820] group-hover:underline">
+                  Open YouTube Channel ↗
+                </span>
+              </a>
             </div>
           </div>
         </div>

@@ -53,8 +53,12 @@
       "description": {
         "en": "Co-founded নির্মাণ to bridge textbook civil engineering theory with clear visual storytelling in Bangla—producing structured scripts, SRT-timed subtitles, and accessible explainers for students and curious learners.",
         "bn": "পাঠ্যবইয়ের জটিল পুরকৌশল তত্ত্বগুলোকে সহজ বাংলা ও ভিজ্যুয়াল ব্যাখ্যার মাধ্যমে শিক্ষার্থীদের কাছে পৌঁছে দিতেই নির্মাণ-এর যাত্রা। প্রতিটি ভিডিওতে সুনির্দিষ্ট স্ক্রিপ্ট, সময়-সামঞ্জস্যপূর্ণ SRT সাবটাইটেল এবং পরিষ্কার ভিজ্যুয়াল উপস্থাপনা ব্যবহার করা হয়।"
-      }
-    }
+      },
+      "logoUrl": "/images/nirman-logo.png",
+      "driveLogoUrl": "https://drive.google.com/file/d/1onatR4aIsaW32pleNPZKaNQtO9UNIJ-h/view?usp=drivesdk"
+    },
+    "avatarUrl": "/images/profile-avatar.webp",
+    "heroPortraitUrl": "/images/hero-portrait.webp"
   },
   "semesterResults": [
     {
@@ -2332,5 +2336,34 @@
       }
     ]
   },
-  "publications": []
+  "publications": [],
+  "vcCeremonyPhotos": [
+    {
+      "id": "vc_1",
+      "title": {
+        "en": "Vice Chancellor's Honour List Ceremony — Award 1",
+        "bn": "ভাইস চ্যান্সেলরস অনার লিস্ট সম্মাননা — ১"
+      },
+      "image": "/images/vc-award-1.jpg",
+      "driveUrl": "https://drive.google.com/file/d/1m1mGuU33UhzfjffTbzIOumLuGBR5Vnaa/view?usp=drivesdk"
+    },
+    {
+      "id": "vc_2",
+      "title": {
+        "en": "Vice Chancellor's Honour List Ceremony — Award 2",
+        "bn": "ভাইস চ্যান্সেলরস অনার লিস্ট সম্মাননা — ২"
+      },
+      "image": "/images/vc-award-2.jpg",
+      "driveUrl": "https://drive.google.com/file/d/1olwWgL9WQtkKGacDlbwGt1Vg7DuuGAbV/view?usp=drivesdk"
+    },
+    {
+      "id": "vc_3",
+      "title": {
+        "en": "Vice Chancellor's Honour List Ceremony — Spring 2025 (May 2026)",
+        "bn": "ভাইস চ্যান্সেলরস অনার লিস্ট — স্প্রিং ২০২৫ (মে ২০২৬)"
+      },
+      "image": "/images/vc-award-3.jpg",
+      "driveUrl": "https://drive.google.com/file/d/1CrzPnnq7XACoUYa0HnuHDpJnggFVnF27/view?usp=drivesdk"
+    }
+  ]
 }
