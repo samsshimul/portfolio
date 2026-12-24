@@ -70,7 +70,7 @@ ${message}`)}`;
   const whatsappDigits = portfolioData.profile.whatsapp.replace(/[^\d]/g, "");
 
   return (
-    <section id="contact" className="scroll-mt-20 border-t border-[var(--border-grid)] bg-[var(--bg-canvas)] py-16 sm:py-20">
+    <section id="contact" className="scroll-mt-20 border-t border-[var(--border-grid)] bg-[var(--bg-surface)]/80 backdrop-blur-[3px] py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--accent-steel)]">
           {pick(UI_COPY.sections.contactEyebrow, lang)}

@@ -20,7 +20,7 @@ export default function LeadershipPage() {
   const { lang } = useApp();
 
   return (
-    <div className="blueprint-bg min-h-[70vh] py-12 sm:py-16">
+    <div className="min-h-[70vh] py-12 sm:py-16">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <Link
           href="/"

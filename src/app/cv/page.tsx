@@ -11,7 +11,7 @@ export default function CvPage() {
   const { lang } = useApp();
 
   return (
-    <div className="blueprint-bg min-h-[75vh] py-10 sm:py-14">
+    <div className="min-h-[75vh] py-10 sm:py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="no-print mb-8">
           <Link

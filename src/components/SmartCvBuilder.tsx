@@ -25,7 +25,7 @@ const PRESETS: Array<{
   {
     id: "geotech",
     title: { en: "Geotechnical / Site Engineering", bn: "জিওটেকনিক্যাল / সাইট ইঞ্জিনিয়ারিং" },
-    meta: { en: "1-page · CE 341 (92%) & Surveying", bn: "১-পেজ · CE 341 (৯২%) ও সার্ভেয়িং" },
+    meta: { en: "1-page · Water, Geotech & Surveying", bn: "১-পেজ · পানি, জিওটেক ও সার্ভেয়িং" },
   },
   {
     id: "general",
@@ -158,7 +158,7 @@ export function SmartCvPreview() {
   );
 
   const projects = portfolioData.projects
-    .filter((p) => p.status !== "draft" && p.status !== "proposed")
+    .filter((p) => p.status === "completed" || p.status === "active")
     .filter((p) => matchesTopics(p.tags))
     .sort((a, b) => a.priority[cvPreset] - b.priority[cvPreset])
     .slice(0, cvPreset === "academic" ? 4 : 3);

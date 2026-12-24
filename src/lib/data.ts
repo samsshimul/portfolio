@@ -13,3 +13,8 @@ export function getDrivePreviewUrl(url?: string | null): string | null {
   const id = extractDriveFileId(url);
   return id ? `https://drive.google.com/file/d/${id}/preview` : null;
 }
+
+export function getDriveThumbnailUrl(url?: string | null, width = 900): string | null {
+  const id = extractDriveFileId(url);
+  return id ? `https://drive.google.com/thumbnail?id=${id}&sz=w${width}` : null;
+}

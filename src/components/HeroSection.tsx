@@ -26,9 +26,13 @@ export function HeroSection() {
     };
   }, []);
 
+  const completedProjectsCount = portfolioData.projects.filter(
+    (p) => p.status === "completed"
+  ).length;
+
   return (
-    <section className="blueprint-bg relative overflow-hidden border-b border-[var(--border-grid)]">
-      {/* Right-edge topographic & finite-element mesh layer (Concept 4) */}
+    <section className="relative overflow-hidden border-b border-[var(--border-grid)]">
+      {/* Right-edge topographic & finite-element mesh layer */}
       <svg
         viewBox="0 0 600 560"
         fill="none"
@@ -36,12 +40,10 @@ export function HeroSection() {
         className="parallax-layer pointer-events-none absolute -right-16 top-0 hidden h-full w-[520px] text-[var(--accent-steel)] opacity-25 dark:opacity-30 md:block"
         style={{ transform: `translateY(${scrollY * 0.08}px)` }}
       >
-        {/* Topographic contours */}
         <path d="M120 40 C240 20, 380 80, 520 30 S620 140, 580 260" stroke="currentColor" strokeWidth="0.9" opacity="0.5" />
         <path d="M100 95 C230 65, 360 130, 500 85 S610 190, 560 320" stroke="currentColor" strokeWidth="0.9" opacity="0.45" />
         <path d="M80 155 C220 120, 340 190, 480 140 S590 250, 530 390" stroke="currentColor" strokeWidth="0.9" opacity="0.4" />
         <path d="M140 230 C270 200, 390 270, 540 220" stroke="currentColor" strokeWidth="0.8" opacity="0.35" />
-        {/* Delaunay finite-element structural mesh */}
         <g stroke="currentColor" strokeWidth="0.8" opacity="0.7">
           <path d="M260 60L380 120L320 210Z" />
           <path d="M380 120L490 95L460 220L320 210Z" />
@@ -61,12 +63,14 @@ export function HeroSection() {
       </svg>
 
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-end gap-10 px-4 pt-12 sm:px-6 md:grid-cols-12 md:pt-16 lg:gap-8">
-        {/* Left editorial column */}
         <div className="pb-6 md:col-span-7 md:pb-14">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-surface)]/90 px-3.5 py-1 font-mono text-xs font-medium text-[var(--accent-navy)] shadow-sm">
+          <Link
+            href="/academics"
+            className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-surface)]/85 px-3.5 py-1 font-mono text-xs font-medium text-[var(--accent-navy)] shadow-sm backdrop-blur-sm transition-colors hover:border-[var(--accent-steel)]"
+          >
             <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent-steel)]" />
             <span>{pick(portfolioData.profile.badge, lang)}</span>
-          </div>
+          </Link>
 
           <h1 className="mt-5 font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-[var(--text-primary)] sm:text-5xl lg:text-6xl">
             {pick(portfolioData.profile.name, lang)}
@@ -92,17 +96,17 @@ export function HeroSection() {
             <button
               type="button"
               onClick={() => setCvModalOpen(true)}
-              className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 py-2.5 text-sm font-semibold text-[var(--text-primary)] transition-colors hover:border-[var(--accent-steel)] hover:text-[var(--accent-navy)]"
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-surface)]/90 px-5 py-2.5 text-sm font-semibold text-[var(--text-primary)] backdrop-blur-sm transition-colors hover:border-[var(--accent-steel)] hover:text-[var(--accent-navy)]"
             >
               <Download className="h-4 w-4" />
               <span>{pick(UI_COPY.hero.downloadCv, lang)}</span>
             </button>
 
             <Link
-              href="/certificates"
+              href="/projects"
               className="inline-flex items-center gap-1.5 px-2 py-2 text-sm font-medium text-[var(--text-secondary)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--accent-navy)]"
             >
-              <span>{pick(UI_COPY.sections.viewAllCerts, lang)}</span>
+              <span>{pick(UI_COPY.sections.viewAllProjects, lang)}</span>
             </Link>
           </div>
 
@@ -111,15 +115,12 @@ export function HeroSection() {
           </p>
         </div>
 
-        {/* Right visual composition (Concept 1 slate disc + CAD truss + cutout portrait) */}
         <div className="relative mx-auto flex w-full max-w-[400px] items-end justify-center md:col-span-5 md:max-w-none">
-          {/* Layer 1: Slate circle backdrop */}
           <div
             aria-hidden="true"
-            className="absolute bottom-6 h-[290px] w-[290px] rounded-full bg-[var(--backdrop-disc)]/90 ring-1 ring-[var(--border-strong)] sm:h-[340px] sm:w-[340px] lg:h-[368px] lg:w-[368px]"
+            className="absolute bottom-6 h-[290px] w-[290px] rounded-full bg-[var(--backdrop-disc)]/85 ring-1 ring-[var(--border-strong)] backdrop-blur-[2px] sm:h-[340px] sm:w-[340px] lg:h-[368px] lg:w-[368px]"
           />
 
-          {/* Layer 1b: Subtle CAD truss wireframe with scroll parallax */}
           <svg
             viewBox="0 0 360 320"
             fill="none"
@@ -145,7 +146,6 @@ export function HeroSection() {
             </text>
           </svg>
 
-          {/* Layer 2 & 3: Cutout portrait breaking circle perimeter with subtle edge mask */}
           <div className="relative z-10 w-[290px] sm:w-[340px] lg:w-[365px]">
             <img
               src="/images/hero-portrait.webp"
@@ -158,36 +158,48 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Compact metric strip */}
-      <div className="border-t border-[var(--border-grid)] bg-[var(--bg-surface)]/80 backdrop-blur-sm">
+      {/* Compact clickable metric strip */}
+      <div className="border-t border-[var(--border-grid)] bg-[var(--bg-surface)]/75 backdrop-blur-md">
         <div className="mx-auto grid max-w-6xl grid-cols-2 divide-x divide-[var(--border-grid)] px-4 sm:px-6 md:grid-cols-4">
-          <div className="px-3 py-4 sm:px-5">
-            <div className="font-mono text-xl font-semibold text-[var(--accent-navy)] sm:text-2xl">
+          <Link
+            href="/academics"
+            className="group px-3 py-4 transition-colors hover:bg-[var(--bg-elevated)]/60 sm:px-5"
+          >
+            <div className="font-mono text-xl font-semibold text-[var(--accent-navy)] group-hover:text-[var(--accent-steel)] sm:text-2xl">
               {portfolioData.meta.cgpa}
             </div>
-            <div className="mt-0.5 text-xs text-[var(--text-muted)]">
+            <div className="mt-0.5 text-xs text-[var(--text-muted)] group-hover:text-[var(--text-primary)]">
               {pick(UI_COPY.hero.quickStats.cgpa, lang)}
             </div>
-          </div>
-          <div className="px-3 py-4 sm:px-5">
+          </Link>
+
+          <Link
+            href="/academics"
+            className="group px-3 py-4 transition-colors hover:bg-[var(--bg-elevated)]/60 sm:px-5"
+          >
             <div className="font-mono text-xl font-semibold text-[var(--accent-navy)] sm:text-2xl">
-              92%
+              {portfolioData.meta.totalCreditsEarned.toFixed(1)}
             </div>
             <div className="mt-0.5 text-xs text-[var(--text-muted)]">
-              {pick(UI_COPY.hero.quickStats.geotech, lang)}
+              {pick(UI_COPY.hero.quickStats.credits, lang)}
             </div>
-          </div>
+          </Link>
+
+          <Link
+            href="/projects"
+            className="group px-3 py-4 transition-colors hover:bg-[var(--bg-elevated)]/60 sm:px-5"
+          >
+            <div className="font-mono text-xl font-semibold text-[var(--accent-navy)] group-hover:text-[var(--accent-steel)] sm:text-2xl">
+              {completedProjectsCount}
+            </div>
+            <div className="mt-0.5 text-xs text-[var(--text-muted)] group-hover:text-[var(--text-primary)]">
+              {pick(UI_COPY.hero.quickStats.projects, lang)}
+            </div>
+          </Link>
+
           <div className="px-3 py-4 sm:px-5">
             <div className="font-mono text-xl font-semibold text-[var(--accent-navy)] sm:text-2xl">
-              {portfolioData.certificates.length}
-            </div>
-            <div className="mt-0.5 text-xs text-[var(--text-muted)]">
-              {pick(UI_COPY.hero.quickStats.certs, lang)}
-            </div>
-          </div>
-          <div className="px-3 py-4 sm:px-5">
-            <div className="font-mono text-xl font-semibold text-[var(--accent-navy)] sm:text-2xl">
-              May 2028
+              {portfolioData.meta.expectedGraduation}
             </div>
             <div className="mt-0.5 text-xs text-[var(--text-muted)]">
               {pick(UI_COPY.hero.quickStats.grad, lang)}

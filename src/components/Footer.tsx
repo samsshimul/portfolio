@@ -11,7 +11,7 @@ export function Footer() {
   const { lang } = useApp();
 
   return (
-    <footer className="no-print border-t border-[var(--border-grid)] bg-[var(--bg-surface)]">
+    <footer className="no-print border-t border-[var(--border-grid)] bg-[var(--bg-surface)]/85 backdrop-blur-sm">
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
@@ -30,6 +30,9 @@ export function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center gap-5 text-xs font-medium text-[var(--text-secondary)]">
+            <Link href="/academics" className="hover:text-[var(--text-primary)]">
+              {pick(UI_COPY.nav.academics, lang)}
+            </Link>
             <Link href="/projects" className="hover:text-[var(--text-primary)]">
               {pick(UI_COPY.nav.projects, lang)}
             </Link>

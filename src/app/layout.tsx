@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Hind_Siliguri, Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 import { Providers } from "@/components/providers";
+import { DynamicBlueprintBackground } from "@/components/DynamicBlueprintBackground";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CvModal } from "@/components/CvModal";
@@ -33,7 +34,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Sams Mohammad Shimul — Civil Engineering Portfolio",
   description:
-    "BSc in Civil Engineering undergraduate at University of Asia Pacific (UAP, CGPA 3.95). Focused on 3D printed concrete (3DPC), structural behavior, geotechnical engineering, and climate-resilient infrastructure.",
+    "BSc in Civil Engineering undergraduate at University of Asia Pacific (UAP, CGPA 3.94). Focused on 3D printed concrete (3DPC), structural behavior, geotechnical engineering, and climate-resilient infrastructure.",
 };
 
 export default function RootLayout({
@@ -47,10 +48,11 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${newsreader.variable} ${inter.variable} ${hindSiliguri.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="flex min-h-screen flex-col">
+      <body className="relative flex min-h-screen flex-col">
         <Providers>
+          <DynamicBlueprintBackground />
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <main className="relative z-10 flex-1">{children}</main>
           <Footer />
           <CvModal />
         </Providers>

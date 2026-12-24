@@ -23,7 +23,7 @@ export function Navbar() {
 
   const navItems = [
     { href: pathname === "/" ? "#about" : "/#about", label: pick(UI_COPY.nav.about, lang) },
-    { href: pathname === "/" ? "#research" : "/#research", label: pick(UI_COPY.nav.research, lang) },
+    { href: "/academics", label: pick(UI_COPY.nav.academics, lang), active: pathname === "/academics" },
     { href: "/projects", label: pick(UI_COPY.nav.projects, lang), active: pathname === "/projects" },
     { href: "/leadership", label: pick(UI_COPY.nav.leadership, lang), active: pathname === "/leadership" },
     { href: "/nirman", label: pick(UI_COPY.nav.nirman, lang), active: pathname === "/nirman" },
@@ -56,7 +56,7 @@ export function Navbar() {
     : "Auto system theme (click for Light)";
 
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-[var(--border-grid)] bg-[var(--bg-canvas)]/90 backdrop-blur-md">
+    <header className="no-print sticky top-0 z-40 border-b border-[var(--border-grid)] bg-[var(--bg-canvas)]/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link
           href="/"
@@ -87,7 +87,6 @@ export function Navbar() {
 
         {/* Controls */}
         <div className="flex shrink-0 items-center gap-2">
-          {/* EN | BN toggle */}
           <div
             className="hidden items-center rounded-full border border-[var(--border-grid)] bg-[var(--bg-surface)] p-0.5 text-xs font-semibold sm:flex"
             role="group"
@@ -117,7 +116,6 @@ export function Navbar() {
             </button>
           </div>
 
-          {/* Theme toggle (Auto -> Light -> Dark) */}
           <button
             type="button"
             onClick={cycleTheme}
@@ -143,7 +141,6 @@ export function Navbar() {
             {pick(UI_COPY.nav.getInTouch, lang)}
           </Link>
 
-          {/* Mobile drawer toggle */}
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
@@ -155,9 +152,8 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="border-t border-[var(--border-grid)] bg-[var(--bg-surface)] px-4 pb-5 pt-4 lg:hidden">
+        <div className="border-t border-[var(--border-grid)] bg-[var(--bg-surface)]/95 px-4 pb-5 pt-4 backdrop-blur-md lg:hidden">
           <div className="mb-4 flex items-center justify-between gap-3">
             <div className="flex items-center rounded-full border border-[var(--border-grid)] bg-[var(--bg-canvas)] p-0.5 text-xs font-semibold">
               <button

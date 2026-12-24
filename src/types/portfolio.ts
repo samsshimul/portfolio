@@ -24,6 +24,16 @@ export interface PriorityMap {
   general: number;
 }
 
+export interface SemesterRecord {
+  id: string;
+  semester: LocalizedText;
+  yearTerm: string;
+  creditsEarned: number;
+  cumulativeCredits: number;
+  sgpa: string;
+  cgpa: string;
+}
+
 export interface EducationItem {
   id: string;
   degree: LocalizedText;
@@ -33,7 +43,6 @@ export interface EducationItem {
   period: LocalizedText;
   score: LocalizedText;
   details?: LocalizedText[];
-  coursework?: string[];
   tags: string[];
   priority: PriorityMap;
 }
@@ -59,18 +68,31 @@ export interface ExperienceItem {
   priority: PriorityMap;
 }
 
-export type ProjectStatus = "active" | "completed" | "proposed" | "draft";
-export type ProjectCategory = "materials" | "structural" | "geotech_surveying" | "digital";
+export type ProjectStatus = "active" | "completed";
+export type ProjectCategory = "structural_materials" | "water_env" | "surveying_digital";
+
+export interface ProjectMediaItem {
+  label: string;
+  url: string;
+  kind: "photo" | "document";
+}
 
 export interface ProjectItem {
   id: string;
+  courseCode?: string;
+  semester?: LocalizedText;
   title: LocalizedText;
   status: ProjectStatus;
   category: ProjectCategory;
   period?: LocalizedText;
   summary: LocalizedText;
+  highlights?: LocalizedText[];
   metrics?: LocalizedText;
   tools: string[];
+  driveFolderUrl?: string | null;
+  photos?: ProjectMediaItem[];
+  files?: ProjectMediaItem[];
+  featured?: boolean;
   tags: string[];
   priority: PriorityMap;
 }
@@ -120,10 +142,12 @@ export interface PortfolioData {
     defaultLang: Lang;
     showPublications: boolean;
     totalCreditsEarned: number;
-    runningCredits: number;
+    semestersCompleted: number;
     cgpa: string;
+    latestSgpa: string;
     batch: string;
     expectedGraduation: string;
+    projectArchiveUrl: string;
   };
   profile: {
     name: LocalizedText;
@@ -146,6 +170,7 @@ export interface PortfolioData {
       description: LocalizedText;
     };
   };
+  semesterResults: SemesterRecord[];
   education: EducationItem[];
   researchInterests: ResearchInterest[];
   experience: ExperienceItem[];

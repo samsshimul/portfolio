@@ -3,11 +3,13 @@
     "lastUpdated": "December 2026",
     "defaultLang": "en",
     "showPublications": false,
-    "totalCreditsEarned": 78.5,
-    "runningCredits": 21.0,
-    "cgpa": "3.95",
+    "totalCreditsEarned": 99.5,
+    "semestersCompleted": 5,
+    "cgpa": "3.94",
+    "latestSgpa": "3.89",
     "batch": "Spring 2024 (Batch 054)",
-    "expectedGraduation": "May 2028"
+    "expectedGraduation": "May 2028",
+    "projectArchiveUrl": "https://drive.google.com/drive/folders/1jQYm12xeS7wZVqlfJcrYRTzmpRTg2XV2"
   },
   "profile": {
     "name": {
@@ -20,16 +22,16 @@
       "bn": "পুরকৌশল স্নাতক শিক্ষার্থী | স্ট্রাকচারাল ও জিওটেকনিক্যাল প্রকৌশল অনুরাগী | গবেষক"
     },
     "badge": {
-      "en": "UAP · CGPA 3.95",
-      "bn": "UAP · সিজিপিএ ৩.৯৫"
+      "en": "UAP · CGPA 3.94",
+      "bn": "UAP · সিজিপিএ ৩.৯৪"
     },
     "bio": {
       "en": "Pursuing a BSc in Civil Engineering at the University of Asia Pacific. Focused on 3D printed concrete (3DPC), structural behavior, geotechnical engineering, and climate-resilient infrastructure—combining lab experimentation with data-driven tools and public science communication.",
       "bn": "ইউনিভার্সিটি অব এশিয়া প্যাসিফিক (UAP)-এ পুরকৌশলে স্নাতক অধ্যয়নরত। আমার কাজের মূল ক্ষেত্র থ্রিডি প্রিন্টেড কংক্রিট (3DPC), স্ট্রাকচারাল ও জিওটেকনিক্যাল প্রকৌশল এবং জলবায়ু-সহনশীল অবকাঠামো—যেখানে ল্যাব গবেষণা, ডেটা-চালিত প্রযুক্তি ও বিজ্ঞান যোগাযোগ একসাথে যুক্ত।"
     },
     "aboutExtended": {
-      "en": "Alongside maintaining a 3.95 CGPA (with 92% marks in Geotechnical Engineering I and 3× Vice Chancellor's Honour List recognition), I lead student research and innovation initiatives as General Secretary of the Research & Innovation Club (RIC) at UAP, mentor juniors through UAP CE Student Aid, and co-create Bangla engineering explainer videos on YouTube through নির্মাণ (@nirman-edu).",
-      "bn": "৩.৯৫ সিজিপিএ (জিওটেকনিক্যাল ইঞ্জিনিয়ারিং I-এ ৯২% নম্বর এবং ৩× ভাইস চ্যান্সেলরস অনার লিস্ট স্বীকৃতি) বজায় রাখার পাশাপাশি আমি UAP-এর রিসার্চ অ্যান্ড ইনোভেশন ক্লাব (RIC)-এর সাধারণ সম্পাদক হিসেবে নেতৃত্ব দিচ্ছি, UAP CE Student Aid-এর মাধ্যমে জুনিয়রদের মেন্টরিং করছি এবং YouTube চ্যানেল নির্মাণ (@nirman-edu)-এর মাধ্যমে বাংলায় সহজবোধ্য প্রকৌশল কনটেন্ট তৈরি করছি।"
+      "en": "Maintaining a 3.94 CGPA across 99.50 earned credits (5 completed semesters) with 3× Vice Chancellor's Honour List recognition, I lead student research and innovation initiatives as General Secretary of the Research & Innovation Club (RIC) at UAP, mentor juniors through UAP CE Student Aid, and co-create Bangla engineering explainer videos on YouTube through নির্মাণ (@nirman-edu).",
+      "bn": "৫টি সম্পন্ন সেমিস্টারে ৯৯.৫০ ক্রেডিট জুড়ে ৩.৯৪ সিজিপিএ এবং ৩× ভাইস চ্যান্সেলরস অনার লিস্ট স্বীকৃতি বজায় রাখার পাশাপাশি আমি UAP-এর রিসার্চ অ্যান্ড ইনোভেশন ক্লাব (RIC)-এর সাধারণ সম্পাদক হিসেবে নেতৃত্ব দিচ্ছি, UAP CE Student Aid-এর মাধ্যমে জুনিয়রদের মেন্টরিং করছি এবং YouTube চ্যানেল নির্মাণ (@nirman-edu)-এর মাধ্যমে বাংলায় সহজবোধ্য প্রকৌশল কনটেন্ট তৈরি করছি।"
     },
     "location": {
       "en": "Savar / Dhaka, Bangladesh",
@@ -54,6 +56,68 @@
       }
     }
   },
+  "semesterResults": [
+    {
+      "id": "sem_1",
+      "semester": {
+        "en": "Spring 2024",
+        "bn": "স্প্রিং ২০২৪"
+      },
+      "yearTerm": "1-1",
+      "creditsEarned": 19.5,
+      "cumulativeCredits": 19.5,
+      "sgpa": "3.92",
+      "cgpa": "3.92"
+    },
+    {
+      "id": "sem_2",
+      "semester": {
+        "en": "Fall 2024",
+        "bn": "ফল ২০২৪"
+      },
+      "yearTerm": "1-2",
+      "creditsEarned": 21.0,
+      "cumulativeCredits": 40.5,
+      "sgpa": "3.98",
+      "cgpa": "3.95"
+    },
+    {
+      "id": "sem_3",
+      "semester": {
+        "en": "Spring 2025",
+        "bn": "স্প্রিং ২০২৫"
+      },
+      "yearTerm": "2-1",
+      "creditsEarned": 20.0,
+      "cumulativeCredits": 60.5,
+      "sgpa": "3.93",
+      "cgpa": "3.94"
+    },
+    {
+      "id": "sem_4",
+      "semester": {
+        "en": "Fall 2025",
+        "bn": "ফল ২০২৫"
+      },
+      "yearTerm": "2-2",
+      "creditsEarned": 18.0,
+      "cumulativeCredits": 78.5,
+      "sgpa": "3.96",
+      "cgpa": "3.95"
+    },
+    {
+      "id": "sem_5",
+      "semester": {
+        "en": "Spring 2026",
+        "bn": "স্প্রিং ২০২৬"
+      },
+      "yearTerm": "3-1",
+      "creditsEarned": 21.0,
+      "cumulativeCredits": 99.5,
+      "sgpa": "3.89",
+      "cgpa": "3.94"
+    }
+  ],
   "education": [
     {
       "id": "edu_bsc_uap",
@@ -74,28 +138,18 @@
         "bn": "স্প্রিং ২০২৪ – মে ২০২৮ (সম্ভাব্য)"
       },
       "score": {
-        "en": "CGPA 3.95 / 4.00 (78.50 credits earned, as of Spring 2026)",
-        "bn": "সিজিপিএ ৩.৯৫ / ৪.০০ (৭৮.৫০ ক্রেডিট সম্পন্ন, স্প্রিং ২০২৬ পর্যন্ত)"
+        "en": "Overall CGPA 3.94 / 4.00 (99.50 credits earned across 5 semesters)",
+        "bn": "মোট সিজিপিএ ৩.৯৪ / ৪.০০ (৫টি সেমিস্টারে ৯৯.৫০ ক্রেডিট সম্পন্ন)"
       },
       "details": [
         {
-          "en": "92% marks in CE 341 — Geotechnical Engineering I (Soil Mechanics)",
-          "bn": "CE 341 — জিওটেকনিক্যাল ইঞ্জিনিয়ারিং I-এ ৯২% নম্বর"
+          "en": "3× Vice Chancellor's Honour List recognition",
+          "bn": "৩× ভাইস চ্যান্সেলরস অনার লিস্ট স্বীকৃতি"
         },
         {
-          "en": "3× Vice Chancellor's Honour List recognition; 21.00 running credits (Spring 2026)",
-          "bn": "৩× ভাইস চ্যান্সেলরস অনার লিস্ট স্বীকৃতি; ২১.০০ চলমান ক্রেডিট (স্প্রিং ২০২৬)"
+          "en": "10 completed lab, fieldwork, drafting, and engineering design projects across 5 semesters",
+          "bn": "৫টি সেমিস্টারে ১০টি সম্পন্ন ল্যাব, ফিল্ডওয়ার্ক, ড্রাফটিং ও ইঞ্জিনিয়ারিং ডিজাইন প্রজেক্ট"
         }
-      ],
-      "coursework": [
-        "CE 311 — Structural Engineering I",
-        "CE 315 — Design of Concrete Structures I",
-        "CE 341 — Geotechnical Engineering I",
-        "CE 331 — Water Supply Engineering & Management",
-        "CE 361 — Open Channel Flow",
-        "CE 205/206 — Numerical Analysis & Programming",
-        "CE 105/106 — Surveying & Practical Surveying",
-        "IMG 303 — Business Management"
       ],
       "tags": [
         "academic",
@@ -308,20 +362,808 @@
   ],
   "projects": [
     {
+      "id": "proj_ce331_halda",
+      "courseCode": "CE 331",
+      "semester": {
+        "en": "Spring 2026",
+        "bn": "স্প্রিং ২০২৬"
+      },
+      "title": {
+        "en": "Design of a Sustainable Water Supply System for the Halda River Basin",
+        "bn": "হালদা নদী অববাহিকার জন্য টেকসই পানি সরবরাহ ব্যবস্থার নকশা"
+      },
+      "status": "completed",
+      "category": "water_env",
+      "period": {
+        "en": "Spring 2026 · CE 331",
+        "bn": "স্প্রিং ২০২৬ · CE 331"
+      },
+      "summary": {
+        "en": "Comprehensive 15-year (2026–2041) water supply system design serving 26,918 projected residents in Chattogram via conjunctive Halda River abstraction and standby deep tubewells, featuring a 5.85 MLD ECR-2023 treatment plant, 687 m³ overhead tank, WHO Water Safety Plan, and carp-spawning ecological safeguards.",
+        "bn": "চট্টগ্রামের হালদা নদী অববাহিকায় ২৬,৯১৮ জনসংখ্যার জন্য ১৫ বছর মেয়াদী (২০২৬–২০৪১) টেকসই পানি সরবরাহ ব্যবস্থার নকশা—যাতে ৫.৮৫ MLD শোধনাগার, ৬৮৭ ঘনমিটার ওভারহেড ট্যাংক, WHO ওয়াটার সেফটি প্ল্যান এবং মাছের প্রজনন সুরক্ষা অন্তর্ভুক্ত।"
+      },
+      "highlights": [
+        {
+          "en": "Demand: 5.85 MLD plant inflow (ADD 3,096 m³/d, MDD 5,572 m³/d, PHD 96.74 L/s)",
+          "bn": "চাহিদা: ৫.৮৫ MLD ট্রিটমেন্ট প্ল্যান্ট (ADD ৩,০৯৬ ও MDD ৫,৫৭২ m³/d)"
+        },
+        {
+          "en": "Full unit sizing: raw-water pond, cascade aerator, tapered flocculator, sedimentation, 4 rapid sand filters, chlorine contact & 1,722 m³ reservoir",
+          "bn": "সম্পূর্ণ ইউনিট নকশা: র-ওয়াটার পন্ড, অ্যারেশন, ফ্লকুলেশন, সেডিমেন্টেশন, র‍্যাপিড স্যান্ড ফিল্টার ও ক্লোরিনেশন"
+        },
+        {
+          "en": "Ecological protection: 0.05%–0.56% abstraction, <= 3 mm fish screens, auto-shutdown during April–June carp spawning",
+          "bn": "পরিবেশ সুরক্ষা: ০.০৫%–০.৫৬% পানি উত্তোলন, ৩ মিমি ফিশ স্ক্রিন ও এপ্রিল–জুন প্রজনন মৌসুমে অটো-শাটডাউন"
+        }
+      ],
+      "metrics": {
+        "en": "5.85 MLD Plant · 26,918 Pop. · 687 m³ Overhead Tank",
+        "bn": "৫.৮৫ MLD প্ল্যান্ট · ২৬,৯১৮ জনসংখ্যা · ৬৮৭ m³ ওভারহেড ট্যাংক"
+      },
+      "tools": [
+        "Google Earth Pro",
+        "Darcy-Weisbach Pumping",
+        "Mass-Curve Sizing",
+        "WHO WSP",
+        "ECR 2023"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1VFM0DfvTUK9ZrU730Lb5RH-2JvU6TrMc",
+      "photos": [],
+      "files": [
+        {
+          "label": "Final Project Report (DOCX)",
+          "url": "https://drive.google.com/file/d/1KXKF4HCXKW1VOI-MVlgSc_GABkz0NGDh/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Final Presentation Slides (PPTX)",
+          "url": "https://drive.google.com/file/d/13pzqkcOyj6T563ksSJ-RmTtCPb0p-ls6/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": true,
+      "tags": [
+        "surveying_geotech",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 4,
+        "geotech": 1,
+        "general": 1
+      }
+    },
+    {
+      "id": "proj_ce332_meghna",
+      "courseCode": "CE 332",
+      "semester": {
+        "en": "Spring 2026",
+        "bn": "স্প্রিং ২০২৬"
+      },
+      "title": {
+        "en": "Meghna River Water Suitability for Textile Wet-Processing & 6-Stage Treatment Train",
+        "bn": "টেক্সটাইল ওয়েট-প্রসেসিংয়ের জন্য মেঘনা নদীর পানির উপযোগিতা ও ৬-ধাপ শোধন প্রক্রিয়া"
+      },
+      "status": "completed",
+      "category": "water_env",
+      "period": {
+        "en": "Spring 2026 · CE 332",
+        "bn": "স্প্রিং ২০২৬ · CE 332"
+      },
+      "summary": {
+        "en": "Physico-chemical laboratory evaluation of 14 APHA water-quality parameters sampled at Meghna Ghat (23.608°N, 90.612°E), identifying 7 non-compliant industrial parameters (Fe 0.53 mg/L, Turbidity 24.51 NTU, True Colour 26 Pt-Co, Hardness 62 mg/L) and specifying a 6-stage treatment train.",
+        "bn": "মেঘনা ঘাট থেকে সংগৃহীত নমুনায় ১৪টি APHA প্যারামিটার বিশ্লেষণ করে ৭টি অসামঞ্জস্যপূর্ণ মাত্রা (আয়রন ০.৫৩ mg/L, টার্বিডিটি ২৪.৫১ NTU, রঙ ২৬ Pt-Co) চিহ্নিতকরণ এবং টেক্সটাইল শিল্পের উপযোগী ৬-ধাপের শোধন প্রক্রিয়া প্রণয়ন।"
+      },
+      "highlights": [
+        {
+          "en": "14 APHA parameters tested: 6 compliant (pH 6.65, TDS 130 mg/L) and 7 exceeding textile limits",
+          "bn": "১৪টি APHA প্যারামিটার পরীক্ষা: ৬টি গ্রহণযোগ্য এবং ৭টি সীমা অতিক্রমকারী"
+        },
+        {
+          "en": "6-stage sequence: screening/aeration, alum/PAC coagulation, sedimentation, dual-media filtration, ion-exchange softening & activated carbon",
+          "bn": "৬-ধাপের শোধন: স্ক্রিনিং-অ্যারেশন, কোয়াগুলেশন, সেডিমেন্টেশন, ফিল্ট্রেশন, আয়ন-এক্সচেঞ্জ ও অ্যাক্টিভেটেড কার্বন"
+        }
+      ],
+      "metrics": {
+        "en": "14 APHA Params · 6-Stage Treatment Train · Meghna Ghat",
+        "bn": "১৪টি APHA প্যারামিটার · ৬-ধাপ শোধন · মেঘনা ঘাট"
+      },
+      "tools": [
+        "APHA Lab Methods",
+        "Water Quality Analysis",
+        "ECR 2023",
+        "Treatment Design"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1jmZbjL80Ls1IkLCUAq2HM3_jV7BEDpQD",
+      "photos": [
+        {
+          "label": "Individual Presentation (Sams Mohammad Shimul)",
+          "url": "https://drive.google.com/file/d/1CTLv6tBDqcXpiVterSgQXOID4E2O82tj/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Group 03 Team Presentation Photo",
+          "url": "https://drive.google.com/file/d/1zp7qv5UfKl6oJOAaE_zcu-ctNVu5vNza/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Section Presentation Group Photo",
+          "url": "https://drive.google.com/file/d/1MdUU1yMWClNNlYf0kOARysOiH7gF5-FX/view?usp=drivesdk",
+          "kind": "photo"
+        }
+      ],
+      "files": [
+        {
+          "label": "Project Report (PDF)",
+          "url": "https://drive.google.com/file/d/1cxzVvtns5mIwwg0x7YX8PnYocn4irOvU/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Presentation Slides (PPTX)",
+          "url": "https://drive.google.com/file/d/1G-dUjEhRN_4r2pgyZx01n_T8ED13u_2b/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": false,
+      "tags": [
+        "surveying_geotech",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 5,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "proj_ce222_teesta",
+      "courseCode": "CE 222",
+      "semester": {
+        "en": "Spring 2026",
+        "bn": "স্প্রিং ২০২৬"
+      },
+      "title": {
+        "en": "Discharge Measuring Structure Calibration for Teesta Barrage Canals",
+        "bn": "তিস্তা ব্যারেজ সেচ খালের জন্য ডিসচার্জ পরিমাপক কাঠামো নির্বাচন ও ক্যালিব্রেশন"
+      },
+      "status": "completed",
+      "category": "water_env",
+      "period": {
+        "en": "Spring 2026 · CE 222",
+        "bn": "স্প্রিং ২০২৬ · CE 222"
+      },
+      "summary": {
+        "en": "Pooled 156 laboratory hydraulic observations across 4 flow-measuring structures (90° V-Notch, Sharp-Crested Rectangular Weir, Sluice Gate, Broad-Crested Weir) using log-log regression calibration to select the optimal sediment-tolerant structure for Teesta Barrage canals.",
+        "bn": "৪টি হাইড্রোলিক পরিমাপক কাঠামোর ১৫৬টি ল্যাব পর্যবেক্ষণ একত্রিত করে লগ-লগ রিগ্রেশন ক্যালিব্রেশনের মাধ্যমে তিস্তা ব্যারেজ খালের জন্য পলি-সহনশীল সর্বোত্তম কাঠামো (ব্রড-ক্রেস্টেড ওয়্যার) নির্বাচন।"
+      },
+      "highlights": [
+        {
+          "en": "Broad-Crested Weir ranked #1 overall (74.0% weighted score; 81.7% field suitability; 4.8% exponent error)",
+          "bn": "ব্রড-ক্রেস্টেড ওয়্যার সামগ্রিকভাবে ১ম (৭৪.০% স্কোর; ৮১.৭% মাঠ উপযোগিতা)"
+        },
+        {
+          "en": "90° V-Notch led lab precision (R² = 0.9898) while Broad-Crested Weir excelled under 80–90% submergence & Himalayan sediment",
+          "bn": "ল্যাবে V-Notch সর্বোচ্চ নির্ভুল (R² = ০.৯৮৯৮), তবে তিস্তার পলি ও সাবমার্জেন্সে ব্রড-ক্রেস্টেড ওয়্যার সেরা"
+        }
+      ],
+      "metrics": {
+        "en": "156 Lab Observations · Broad-Crested Weir #1 (74.0%)",
+        "bn": "১৫৬ ল্যাব পর্যবেক্ষণ · ব্রড-ক্রেস্টেড ওয়্যার #১ (৭৪.০%)"
+      },
+      "tools": [
+        "Log-Log Regression",
+        "Hydraulics Lab",
+        "Multi-Criteria Matrix",
+        "Data Pooling"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1x9POwxRNPVhAlzKLWeKefKbKZeEFXfNp",
+      "photos": [
+        {
+          "label": "Presentation Group Photo with Course Teacher",
+          "url": "https://drive.google.com/file/d/1QJut92SXFatHqSIUctVWGqwdSZtWhxFv/view?usp=drivesdk",
+          "kind": "photo"
+        }
+      ],
+      "files": [
+        {
+          "label": "Project Report (PDF)",
+          "url": "https://drive.google.com/file/d/184gtHrTkFJG_wHLDFz_z-t_fn7KqWt85/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Presentation Slides (PPTX)",
+          "url": "https://drive.google.com/file/d/1lbfNUC9D5UQ3q1ISz1wdRdS_1iEpWqE3/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": true,
+      "tags": [
+        "surveying_geotech",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 4,
+        "geotech": 2,
+        "general": 2
+      }
+    },
+    {
+      "id": "proj_ce206_python",
+      "courseCode": "CE 206",
+      "semester": {
+        "en": "Fall 2025",
+        "bn": "ফল ২০২৫"
+      },
+      "title": {
+        "en": "Smart Urban Route Classification & Rickshaw Demand Management System",
+        "bn": "স্মার্ট আরবান রুট ক্লাসিফিকেশন ও রিকশা চাহিদা ব্যবস্থাপনা সিস্টেম"
+      },
+      "status": "completed",
+      "category": "surveying_digital",
+      "period": {
+        "en": "Fall 2025 · CE 206 (Best Presenter Award)",
+        "bn": "ফল ২০২৫ · CE 206 (বেস্ট প্রেজেন্টার অ্যাওয়ার্ড)"
+      },
+      "summary": {
+        "en": "Interactive Python transport-planning tool in Google Colab integrating 930 official BRTA Dhaka bus routes and 46 urban area populations from Banglapedia with O(1) demand lookup and Matplotlib analytics—awarded Best Presenter at UAP.",
+        "bn": "Google Colab-এ Python ব্যবহার করে ৯৩০টি সরকারি BRTA বাস রুট এবং ঢাকার ৪৬টি এলাকার জনসংখ্যার তথ্য সমন্বিত ইন্টারেক্টিভ ট্রান্সপোর্ট-প্ল্যানিং টুল, যা UAP-তে বেস্ট প্রেজেন্টার অ্যাওয়ার্ড অর্জন করে।"
+      },
+      "highlights": [
+        {
+          "en": "3 Modules: Bus-priority vs. Rickshaw route classifier, O(1) area demand estimator, automated Matplotlib charts",
+          "bn": "৩টি মডিউল: বাস-প্রায়োরিটি রুট শ্রেণিবিন্যাস, O(1) চাহিদা নির্ণায়ক এবং অটোমেটেড Matplotlib চার্ট"
+        },
+        {
+          "en": "Analytics across 46 zones: Mean 16,787 · Median 12,826 · Peak in Savar (110,872 rickshaws)",
+          "bn": "৪৬টি এলাকার বিশ্লেষণ: গড় ১৬,৭৮৭ · সর্বাধিক চাহিদা সাভারে (১,১০,৮৭২ রিকশা)"
+        }
+      ],
+      "metrics": {
+        "en": "Best Presenter Award · 930 BRTA Routes · 46 Dhaka Zones",
+        "bn": "বেস্ট প্রেজেন্টার অ্যাওয়ার্ড · ৯৩০ BRTA রুট · ৪৬ এলাকা"
+      },
+      "tools": [
+        "Python",
+        "Google Colab",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1zGmfMAlpyclOEKZLzCZysCUN-qhLrXP-",
+      "photos": [
+        {
+          "label": "Best Presenter Award Presentation with Course Teacher",
+          "url": "https://drive.google.com/file/d/1Z0rLZ0V5m757JhqpTkLOpIQHoZHBO1yh/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Best Presenter Award — Team Photo outside CE 605",
+          "url": "https://drive.google.com/file/d/1UEHewiMlDJ3NTfjLKtmYg5RSSk8psssy/view?usp=drivesdk",
+          "kind": "photo"
+        }
+      ],
+      "files": [
+        {
+          "label": "Project Report (PDF)",
+          "url": "https://drive.google.com/file/d/1EKAeHcXR_69Vv8Z4Jg65AwT1B-X0ZiFa/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Presentation Slides (PPTX)",
+          "url": "https://drive.google.com/file/d/1uYfaOeFT3ZCZ3ZiHv0t9L8gLLLAulo8r/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": true,
+      "tags": [
+        "cad_docs",
+        "research_3dpc",
+        "competitions"
+      ],
+      "priority": {
+        "academic": 1,
+        "structural": 3,
+        "geotech": 3,
+        "general": 1
+      }
+    },
+    {
+      "id": "proj_ce212_rebar",
+      "courseCode": "CE 212",
+      "semester": {
+        "en": "Fall 2025",
+        "bn": "ফল ২০২৫"
+      },
+      "title": {
+        "en": "Seismic Evaluation of 500 Grade Deformed Rebars under BNBC 2020 SDC-D",
+        "bn": "BNBC 2020 SDC-D অনুযায়ী ৫০০ গ্রেড রিবারের ভূমিকম্প-সহনশীলতা মূল্যায়ন"
+      },
+      "status": "completed",
+      "category": "structural_materials",
+      "period": {
+        "en": "Fall 2025 · CE 212",
+        "bn": "ফল ২০২৫ · CE 212"
+      },
+      "summary": {
+        "en": "Universal Testing Machine (UTM) axial tension testing of three 16 mm commercial Bangladeshi 500-grade deformed steel specimens per ASTM A615, ASTM A370, and BNBC 2020 Part 6 Chapter 8 for Seismic Design Category D compliance.",
+        "bn": "ASTM A615, A370 এবং BNBC 2020 অনুসারে বাংলাদেশে উৎপাদিত ১৬ মিমি ৫০০-গ্রেড রডের ৩টি নমুনায় UTM টেনশন টেস্টের মাধ্যমে ভূমিকম্প-নকশা ক্যাটাগরি D (SDC-D) উপযোগিতা যাচাই।"
+      },
+      "highlights": [
+        {
+          "en": "Yield Strength (fy): avg 545.4 MPa vs. 500 MPa min (+9.1%, PASS)",
+          "bn": "ইল্ড স্ট্রেংথ (fy): গড় ৫৪৫.৪ MPa (সর্বনিম্ন ৫০০ MPa-এর চেয়ে +৯.১%, PASS)"
+        },
+        {
+          "en": "Ductility (fu/fy): avg 1.337 vs. 1.25 min (PASS) · Elongation: 17.2% vs. 9% min (cup-and-cone fracture)",
+          "bn": "ডাক্টিলিটি অনুপাত (fu/fy): ১.৩৩৭ (ন্যূনতম ১.২৫, PASS) · ইলঙ্গেশন: ১৭.২%"
+        }
+      ],
+      "metrics": {
+        "en": "fy = 545.4 MPa · fu/fy = 1.337 · 17.2% Elongation (PASS)",
+        "bn": "fy = ৫৪৫.৪ MPa · fu/fy = ১.৩৩৭ · ১৭.২% ইলঙ্গেশন"
+      },
+      "tools": [
+        "UTM Tensile Testing",
+        "BNBC 2020 SDC-D",
+        "ASTM A615 / A370",
+        "Steel Ductility"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1-5Gc0FrR-8gEwx6GXaghmbB5ATD1hS6K",
+      "photos": [],
+      "files": [
+        {
+          "label": "Project Report (PDF)",
+          "url": "https://drive.google.com/file/d/1ayysMQqvjVCUvG_FM9yUDt996V5TpKkn/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Presentation Slides (PPTX)",
+          "url": "https://drive.google.com/file/d/1MMXvyjvaADVEG9AgxsD45g5zpd6_JDML/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Signed Lab Datasheet & Handwritten Report (PDF)",
+          "url": "https://drive.google.com/file/d/1ov40fKA0vwuz_aQtYidLu9hnaHb6mN5D/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": false,
+      "tags": [
+        "mix_design",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 2,
+        "structural": 1,
+        "geotech": 3,
+        "general": 2
+      }
+    },
+    {
+      "id": "proj_ce202_mortar",
+      "courseCode": "CE 202",
+      "semester": {
+        "en": "Spring 2025",
+        "bn": "স্প্রিং ২০২৫"
+      },
+      "title": {
+        "en": "Optimizing Mortar for Plaster/Render under Variable Aggregates & Moisture",
+        "bn": "ভিন্ন অ্যাগ্রিগেট ও আর্দ্রতায় প্লাস্টার/রেন্ডার মর্টারের অপ্টিমাইজেশন"
+      },
+      "status": "completed",
+      "category": "structural_materials",
+      "period": {
+        "en": "Spring 2025 · CE 202",
+        "bn": "স্প্রিং ২০২৫ · CE 202"
+      },
+      "summary": {
+        "en": "Five-test ASTM mortar optimization study (56.2% local sand, 43.8% Sylhet sand, 2.7% moisture, effective w/c = 0.52) covering Sieve Analysis (C136), Normal Consistency (C187), Compressive Strength (C109), Specific Gravity (C128), and Unit Weight/Voids (C29).",
+        "bn": "৫টি ASTM পরীক্ষার (C136, C187, C109, C128, C29) মাধ্যমে ৫৬.২% লোকাল ও ৪৩.৮% সিলেট বালির সমন্বয়ে প্লাস্টার মর্টারের শক্তি ও গুণগত মান বিশ্লেষণ।"
+      },
+      "highlights": [
+        {
+          "en": "ASTM C109 7-day average compressive strength: 15.53 MPa (within 3% of 16 MPa lab benchmark)",
+          "bn": "ASTM C109 ৭ দিনের গড় কম্প্রেসিভ স্ট্রেংথ: ১৫.৫৩ MPa (১৬ MPa লক্ষ্যমাত্রার ৩%-এর মধ্যে)"
+        },
+        {
+          "en": "FM = 2.097 · Normal Consistency = 25.9% · Bulk SG (SSD) = 2.31 · Absorption = 5.5%",
+          "bn": "FM = ২.০৯৭ · নরমাল কনসিস্টেন্সি = ২৫.৯% · বাল্ক SG (SSD) = ২.৩১"
+        }
+      ],
+      "metrics": {
+        "en": "5 ASTM Tests · 15.53 MPa (7-Day) · FM 2.097",
+        "bn": "৫টি ASTM টেস্ট · ১৫.৫৩ MPa · FM ২.০৯৭"
+      },
+      "tools": [
+        "ASTM C109 / C136 / C187",
+        "ASTM C128 / C29",
+        "Mortar Mix Design",
+        "Lab Reporting"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/14T3NApVoZQ6dBSoWy9mp_hTFlgi-BUWk",
+      "photos": [],
+      "files": [
+        {
+          "label": "Final Project Report (PDF)",
+          "url": "https://drive.google.com/file/d/1tUUi0_R3yYEl7svkri7p0iwFuHsMdyCX/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Presentation Slides (PPTX)",
+          "url": "https://drive.google.com/file/d/1G3tljLDi9yJCcNN3pZ3T0CipDePaSqPn/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Instructions & Rubric (PDF)",
+          "url": "https://drive.google.com/file/d/143QieagC79n6ASnybEEhVaEjtk3mQmFB/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": false,
+      "tags": [
+        "mix_design",
+        "research_3dpc"
+      ],
+      "priority": {
+        "academic": 3,
+        "structural": 2,
+        "geotech": 3,
+        "general": 3
+      }
+    },
+    {
+      "id": "proj_ce200_boq",
+      "courseCode": "CE 200",
+      "semester": {
+        "en": "Spring 2025",
+        "bn": "স্প্রিং ২০২৫"
+      },
+      "title": {
+        "en": "Quantity Estimation, Cost Analysis & BoQ for a 6-Story RCC Framed Building",
+        "bn": "৬-তলা আরসিসি ভবনের কোয়ান্টিটি এস্টিমেশন, ব্যয় বিশ্লেষণ ও বিওকিউ (BoQ)"
+      },
+      "status": "completed",
+      "category": "structural_materials",
+      "period": {
+        "en": "Spring 2025 · CE 200",
+        "bn": "স্প্রিং ২০২৫ · CE 200"
+      },
+      "summary": {
+        "en": "Itemized steel bar takeoff, concrete volume, cement/sand/aggregate quantities, earthwork excavation for 15 isolated footings, and BDT cost/BoQ compilation for a 3×3 bay (56 ft × 52 ft) 6-story RCC building.",
+        "bn": "৩×৩ বে (৫৬ × ৫২ ফুট) ৬-তলা আরসিসি ভবনের ১৫টি ফুটিংয়ের মাটি খনন, রিইনফোর্সিং স্টিল, সিমেন্ট, বালি ও খোয়া পরিমাপসহ পূর্ণাঙ্গ ব্যয় বিশ্লেষণ ও BoQ প্রণয়ন।"
+      },
+      "highlights": [
+        {
+          "en": "Covered 6.5 in slabs, FB1/FB2 beams (12×24 in), C1/C2 columns across 6 stories, and 15 F-1/F-2 footings",
+          "bn": "৬.৫ ইঞ্চি স্ল্যাব, FB1/FB2 বিম, C1/C2 কলাম এবং ১৫টি F-1/F-2 ফুটিংয়ের বিস্তারিত হিসাব"
+        },
+        {
+          "en": "Includes full reinforcement detailing sheets for slabs, beams, columns, footings, and excavation",
+          "bn": "স্ল্যাব, বিম, কলাম, ফুটিং ও খননের সম্পূর্ণ রিইনফোর্সমেন্ট ডিটেইলিং শীট সংযুক্ত"
+        }
+      ],
+      "metrics": {
+        "en": "6-Story · 56×52 ft Grid · 15 Footings · Complete BoQ",
+        "bn": "৬-তলা · ৫৬×৫২ ফুট গ্রিড · ১৫টি ফুটিং · সম্পূর্ণ BoQ"
+      },
+      "tools": [
+        "Quantity Takeoff",
+        "BoQ Compilation",
+        "RCC Detailing",
+        "Cost Analysis"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1V1bbtV6ot-a7AscDGn5oo1Ugrwir_xYB",
+      "photos": [],
+      "files": [
+        {
+          "label": "Design Data of Project (PDF)",
+          "url": "https://drive.google.com/file/d/1NVRv1Y425COB9SRr9EiRJTlseR6TtYC4/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Slab Reinforcement Detailing (PDF)",
+          "url": "https://drive.google.com/file/d/1yQBpm6EXEbDmF0HHZcALV5YVdm85dvtj/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Beam Reinforcement Detailing (PDF)",
+          "url": "https://drive.google.com/file/d/1yHIOWa_ska6HVRPek-zVvxcVWco_h1uW/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Column Reinforcement Detailing (PDF)",
+          "url": "https://drive.google.com/file/d/1VPFR8O1RGAWP090XojmefEJz945cYd1I/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Column Layout (PDF)",
+          "url": "https://drive.google.com/file/d/1URpWHuu6b9rQ-PnIN5iCy9vbkp_OvIYq/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Footing Reinforcement Detailing (PDF)",
+          "url": "https://drive.google.com/file/d/1FLTmghfo9f4Qg8o8ErrFEMPVJTNXJdMT/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Footing Layout (PDF)",
+          "url": "https://drive.google.com/file/d/19eWY0tl_dRXtCW3e8NO22yJOJ39cV9vA/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Footing Excavation (PDF)",
+          "url": "https://drive.google.com/file/d/1L1UEkyqpY9gizlZNtXGo8stTJKzLa1IY/view?usp=drivesdk",
+          "kind": "document"
+        },
+        {
+          "label": "Project Task Brief (DOCX)",
+          "url": "https://drive.google.com/file/d/1SkJMNhXhkeHrGAT9mtsx3D9zfzyo9RM-/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": false,
+      "tags": [
+        "cad_docs",
+        "mix_design"
+      ],
+      "priority": {
+        "academic": 5,
+        "structural": 2,
+        "geotech": 4,
+        "general": 3
+      }
+    },
+    {
+      "id": "proj_ce106_surveying",
+      "courseCode": "CE 106",
+      "semester": {
+        "en": "Fall 2024",
+        "bn": "ফল ২০২৪"
+      },
+      "title": {
+        "en": "Practical Surveying Intensive Fieldwork Program (9 Field Experiments)",
+        "bn": "প্র্যাকটিক্যাল সার্ভেয়িং ইনটেনসিভ ফিল্ডওয়ার্ক (৯টি মাঠপর্যায়ের পরীক্ষা)"
+      },
+      "status": "completed",
+      "category": "surveying_digital",
+      "period": {
+        "en": "Fall 2024 · CE 106 (5-Day Field Program)",
+        "bn": "ফল ২০২৪ · CE 106 (৫-দিনের ফিল্ড প্রোগ্রাম)"
+      },
+      "summary": {
+        "en": "Completed a 5-day intensive field surveying program across UAP campus zones covering all 9 core field experiments: Chain Surveying, House Setting (3-4-5 rule), Plane Table, Trigonometric Leveling, Grid Contouring (0.1 m Excel maps), Closed Pentagonal Traverse, Irregular Area, Curve Setting, and 100 m Route Leveling.",
+        "bn": "UAP ক্যাম্পাসে ৫ দিনব্যাপী ফিল্ড সার্ভেয়িং প্রোগ্রামে ৯টি মূল পরীক্ষা সম্পন্ন: চেইন সার্ভে, হাউজ সেটিং, প্লেন টেবিল, ট্রিগোনোমেট্রিক লেভেলিং, কনট্যুরিং, ক্লোজড ট্র্যাভার্স, এরিয়া নির্ণয়, কার্ভ সেটিং ও রুট লেভেলিং।"
+      },
+      "highlights": [
+        {
+          "en": "Grid contouring over 10 m × 10 m site (2.5 m grid, 7.00 m BM) plotted at 0.1 m intervals in Excel",
+          "bn": "১০×১০ মিটার গ্রিড কনট্যুরিং এবং এক্সেলে ০.১ মিটার ব্যবধানে কনট্যুর ম্যাপ অঙ্কন"
+        },
+        {
+          "en": "100 m route leveling verified by both Line of Collimation and Rise & Fall methods with cut-and-fill profile",
+          "bn": "লাইন অব কলিমেশন ও রাইজ-অ্যান্ড-ফল উভয় পদ্ধতিতে ১০০ মিটার রুট লেভেলিং ও প্রোফাইল"
+        }
+      ],
+      "metrics": {
+        "en": "9 Field Experiments · Digital Theodolite · 5-Day Program",
+        "bn": "৯টি ফিল্ড এক্সপেরিমেন্ট · ডিজিটাল থিওডোলাইট"
+      },
+      "tools": [
+        "Digital Theodolite",
+        "Plane Table",
+        "Leveling & Contouring",
+        "Excel Plotting"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1j4-sk_m1NrJWHPtlkUOilPo_X98cpR1D",
+      "photos": [
+        {
+          "label": "Group Theodolite Field Demonstration",
+          "url": "https://drive.google.com/file/d/14Hsbwa7NuglV1U5hhhCn-YzlJtPXLN1d/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Digital Theodolite Sighting",
+          "url": "https://drive.google.com/file/d/1-JPN08DUAWPxzUMYyGHvUR1oQuodTR25/view?usp=drivesdk",
+          "kind": "photo"
+        }
+      ],
+      "files": [
+        {
+          "label": "Practical Surveying Lab Manual (PDF)",
+          "url": "https://drive.google.com/file/d/1tvaNKiCIFgFPQFzqbNABX76OIFF62lLM/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": false,
+      "tags": [
+        "surveying_geotech"
+      ],
+      "priority": {
+        "academic": 4,
+        "structural": 5,
+        "geotech": 1,
+        "general": 3
+      }
+    },
+    {
+      "id": "proj_ce104_septic",
+      "courseCode": "CE 104",
+      "semester": {
+        "en": "Fall 2024",
+        "bn": "ফল ২০২৪"
+      },
+      "title": {
+        "en": "Septic Tank System: AutoCAD 2D Drawings & 3D Physical Model",
+        "bn": "সেপটিক ট্যাংক সিস্টেম: AutoCAD ২ডি ড্রয়িং ও ৩ডি ফিজিক্যাল মডেল"
+      },
+      "status": "completed",
+      "category": "water_env",
+      "period": {
+        "en": "Fall 2024 · CE 104",
+        "bn": "ফল ২০২৪ · CE 104"
+      },
+      "summary": {
+        "en": "Drafted complete AutoCAD 2D plan and longitudinal section drawings and built a scaled 3D cutaway physical model featuring an Inspection Pit (2×2 ft), Two-Chamber Septic Tank (16 ft 1 in × 6 ft) with baffle wall and T-pipes, and a 30 ft deep Circular Soak Pit.",
+        "bn": "ইন্সপেকশন পিট, ব্যাফল ওয়াল ও টি-পাইপযুক্ত দুই-চেম্বারের সেপটিক ট্যাংক এবং ৩০ ফুট গভীর সোক পিটের সম্পূর্ণ AutoCAD ২ডি প্ল্যান-সেকশন ড্রয়িং ও খোলা-ঢাকনাযুক্ত ৩ডি ফিজিক্যাল মডেল।"
+      },
+      "highlights": [
+        {
+          "en": "Removable top slab revealing baffle openings, 6 in inlet/outlet T-pipes, manholes, and 2 in gas vent",
+          "bn": "অপসারণযোগ্য টপ স্ল্যাব, অভ্যন্তরীণ ব্যাফল ওয়াল, ৬ ইঞ্চি টি-পাইপ, ম্যানহোল ও গ্যাস ভেন্ট"
+        },
+        {
+          "en": "Includes full AutoCAD PDF drawing sheet plus 5 fabrication and presentation photos",
+          "bn": "সম্পূর্ণ AutoCAD পিডিএফ ড্রয়িং এবং ৫টি নির্মাণ ও প্রেজেন্টেশন ছবি সংযুক্ত"
+        }
+      ],
+      "metrics": {
+        "en": "AutoCAD 2D Plan/Section · Removable-Slab 3D Model",
+        "bn": "AutoCAD ২ডি ড্রয়িং · ৩ডি ফিজিক্যাল মডেল"
+      },
+      "tools": [
+        "AutoCAD 2D",
+        "Sanitary Detailing",
+        "3D Physical Modeling"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/10H1h7r6_FSDUFxRso_nHTikXfsF2eqOj",
+      "photos": [
+        {
+          "label": "Open Interior Top View (HD)",
+          "url": "https://drive.google.com/file/d/1n6TYqcERew_Fb-sV_M5p35Xut13tKyWa/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Isometric Fabrication View",
+          "url": "https://drive.google.com/file/d/129yj1aqRJ5wco1iv6q38qgWLgYZcXoV6/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Presentation View",
+          "url": "https://drive.google.com/file/d/1RA1L8_KIeFnjdlUN8Rf22vnCNbZK_-LC/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Closed Slab Top View",
+          "url": "https://drive.google.com/file/d/17wMwbZDYzYzu9Pbs0gjGBNa9GbfUIUcj/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Open Interior Top View (PNG)",
+          "url": "https://drive.google.com/file/d/1ZLm44kBIlMgg4r4BYpJJbLyHvfdZZJDq/view?usp=drivesdk",
+          "kind": "photo"
+        }
+      ],
+      "files": [
+        {
+          "label": "Septic Tank AutoCAD Plan & Section (PDF)",
+          "url": "https://drive.google.com/file/d/10VPwHu6A795avDY0njfNGH2X9X7y1GzD/view?usp=drivesdk",
+          "kind": "document"
+        }
+      ],
+      "featured": false,
+      "tags": [
+        "cad_docs"
+      ],
+      "priority": {
+        "academic": 5,
+        "structural": 3,
+        "geotech": 4,
+        "general": 4
+      }
+    },
+    {
+      "id": "proj_ce102_model",
+      "courseCode": "CE 102",
+      "semester": {
+        "en": "Spring 2024",
+        "bn": "স্প্রিং ২০২৪"
+      },
+      "title": {
+        "en": "3D Load-Bearing Building Model with Sectional Foundation Detail",
+        "bn": "সেকশনাল ফাউন্ডেশন ডিটেইলসহ ৩ডি লোড-বেয়ারিং ভবন মডেল"
+      },
+      "status": "completed",
+      "category": "structural_materials",
+      "period": {
+        "en": "Spring 2024 · CE 102",
+        "bn": "স্প্রিং ২০২৪ · CE 102"
+      },
+      "summary": {
+        "en": "A2-footprint (24×16 in) architectural and structural cutaway physical model illustrating load-bearing brick masonry walls, dog-legged RCC staircase, lintels, sunshades, and stepped brick footings over C.C. and Brick Flat Soling (B.F.S.) with G.L. and P.L. markers.",
+        "bn": "A2 আকারের (২৪×১৬ ইঞ্চি) কাটঅ্যাওয়ে ৩ডি মডেল—যাতে লোড-বেয়ারিং ইটের দেয়াল, সিঁড়ি, লিন্টেল, সানশেড এবং C.C. ও B.F.S. স্তরের ওপর ধাপে ধাপে ইটের ফাউন্ডেশন ফুটিয়ে তোলা হয়েছে।"
+      },
+      "highlights": [
+        {
+          "en": "Vertical cutaway exposing stepped masonry footings, C.C., B.F.S., interior partitions, and RCC staircase",
+          "bn": "ভার্টিকেল কাটঅ্যাওয়ে সেকশনে ফুটিং, C.C., B.F.S., অভ্যন্তরীণ দেয়াল ও সিঁড়ির স্পষ্ট উপস্থাপনা"
+        },
+        {
+          "en": "Built strictly to 24 in × 16 in A2 footprint specification with 4 project photos",
+          "bn": "২৪×১৬ ইঞ্চি (A2) নির্ধারিত মাপে তৈরি ও ৪টি মডেল ফটো সংযুক্ত"
+        }
+      ],
+      "metrics": {
+        "en": "24×16 in (A2) Cutaway Model · C.C. & B.F.S. Detailing",
+        "bn": "২৪×১৬ ইঞ্চি (A2) কাটঅ্যাওয়ে মডেল · ফাউন্ডেশন ডিটেইল"
+      },
+      "tools": [
+        "Civil Engineering Drawing",
+        "Sectional Detailing",
+        "3D Scale Modeling"
+      ],
+      "driveFolderUrl": "https://drive.google.com/drive/folders/16MRd6KeRVMHw4ZTLdFydngqrPXXiJfAu",
+      "photos": [
+        {
+          "label": "Sectional Cutaway View",
+          "url": "https://drive.google.com/file/d/1ozXw1eccnYzPUEeZ6FCO7qkwlHeoZhfQ/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Exterior Isometric View",
+          "url": "https://drive.google.com/file/d/1MWlRrmFqFRJ3Ihjvv5VRbev0GSZwEjC9/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Front Elevation Presentation",
+          "url": "https://drive.google.com/file/d/1F78nIhWvcN9j7_MJ3zyIudtlSYeQAq3V/view?usp=drivesdk",
+          "kind": "photo"
+        },
+        {
+          "label": "Project Team Photo",
+          "url": "https://drive.google.com/file/d/1uyV-LmspTW0sgvWcaudddvd8hk-WHG2A/view?usp=drivesdk",
+          "kind": "photo"
+        }
+      ],
+      "files": [],
+      "featured": false,
+      "tags": [
+        "cad_docs",
+        "mix_design"
+      ],
+      "priority": {
+        "academic": 6,
+        "structural": 3,
+        "geotech": 5,
+        "general": 4
+      }
+    },
+    {
       "id": "proj_3dpc",
       "title": {
         "en": "3D Printed Concrete (3DPC) Research & Study",
         "bn": "থ্রিডি প্রিন্টেড কংক্রিট (3DPC) গবেষণা ও পর্যালোচনা"
       },
       "status": "active",
-      "category": "materials",
+      "category": "structural_materials",
       "period": {
-        "en": "2026 – Ongoing",
-        "bn": "২০২৬ – চলমান"
+        "en": "2026 – Ongoing (Independent Study)",
+        "bn": "২০২৬ – চলমান (স্বতন্ত্র গবেষণা)"
       },
       "summary": {
-        "en": "Academic literature review and presentation investigating additive concrete manufacturing workflows, material rheology challenges, and adoption prospects in Bangladesh.",
-        "bn": "বাংলাদেশে থ্রিডি প্রিন্টেড কংক্রিটের কার্যপদ্ধতি, উপাদানগত সীমাবদ্ধতা এবং টেকসই ব্যবহারের সম্ভাবনা নিয়ে একাডেমিক গবেষণা পর্যালোচনা ও প্রেজেন্টেশন।"
+        "en": "Independent academic literature review and presentation investigating additive concrete manufacturing workflows, material rheology constraints, and sustainable adoption prospects in Bangladesh.",
+        "bn": "বাংলাদেশে থ্রিডি প্রিন্টেড কংক্রিটের কার্যপদ্ধতি, উপাদানগত সীমাবদ্ধতা এবং টেকসই ব্যবহারের সম্ভাবনা নিয়ে স্বতন্ত্র একাডেমিক গবেষণা পর্যালোচনা ও প্রেজেন্টেশন।"
       },
       "metrics": {
         "en": "Focus: Sustainable Mixes & Printability",
@@ -332,216 +1174,19 @@
         "Presentation Design",
         "LaTeX"
       ],
+      "driveFolderUrl": null,
+      "photos": [],
+      "files": [],
+      "featured": false,
       "tags": [
         "research_3dpc",
         "mix_design"
       ],
       "priority": {
-        "academic": 1,
-        "structural": 2,
-        "geotech": 3,
-        "general": 2
-      }
-    },
-    {
-      "id": "proj_mix_design",
-      "title": {
-        "en": "Fine Aggregate Concrete Mix Design (16 MPa)",
-        "bn": "ফাইন অ্যাগ্রিগেট কংক্রিট মিক্স ডিজাইন (১৬ MPa)"
-      },
-      "status": "completed",
-      "category": "materials",
-      "period": {
-        "en": "Concrete Lab Coursework",
-        "bn": "কংক্রিট ল্যাব কোর্সওয়ার্ক"
-      },
-      "summary": {
-        "en": "Laboratory mix design study combining 40% silt sand and 60% local sand at a 0.40 water-cement ratio, achieving 16 MPa compressive strength across fine aggregate tests.",
-        "bn": "০.৪০ ওয়াটার-সিমেন্ট অনুপাতে ৪০% সিল্ট বালি ও ৬০% লোকাল বালির সমন্বয়ে পরীক্ষাগারভিত্তিক মিক্স ডিজাইন, যেখানে ১৬ MPa কম্প্রেসিভ স্ট্রেংথ অর্জিত হয়।"
-      },
-      "metrics": {
-        "en": "40% Silt / 60% Local Sand · w/c 0.40 · 16 MPa",
-        "bn": "৪০% সিল্ট / ৬০% লোকাল বালি · w/c ০.৪০ · ১৬ MPa"
-      },
-      "tools": [
-        "Concrete Mix Design",
-        "Compression Testing",
-        "Lab Reporting"
-      ],
-      "tags": [
-        "mix_design",
-        "research_3dpc"
-      ],
-      "priority": {
-        "academic": 2,
-        "structural": 1,
-        "geotech": 2,
-        "general": 1
-      }
-    },
-    {
-      "id": "proj_ce105_survey",
-      "title": {
-        "en": "Engineering Surveying Fieldwork (CE 105 / 106)",
-        "bn": "ইঞ্জিনিয়ারিং সার্ভেয়িং ফিল্ডওয়ার্ক (CE 105 / 106)"
-      },
-      "status": "completed",
-      "category": "geotech_surveying",
-      "period": {
-        "en": "Fall 2024",
-        "bn": "ফল ২০২৪"
-      },
-      "summary": {
-        "en": "Comprehensive theoretical and practical surveying covering compass, traverse, tachometry, contouring, theodolite operations, EDM, hydrographic surveying, and photogrammetry.",
-        "bn": "কম্পাস, ট্র্যাভার্স, ট্যাকোমেট্রি, কনট্যুরিং, থিওডোলাইট, ইডিএম, হাইড্রোগ্রাফিক সার্ভেয়িং ও ফোটোগ্রামেট্রি অন্তর্ভুক্ত সম্পূর্ণ মাঠপর্যায়ের জরিপ ও অধ্যয়ন।"
-      },
-      "metrics": {
-        "en": "Grade: A+ in both CE 105 & CE 106",
-        "bn": "গ্রেড: CE 105 এবং CE 106 উভয়েই A+"
-      },
-      "tools": [
-        "Theodolite",
-        "Contouring",
-        "EDM Concepts"
-      ],
-      "tags": [
-        "surveying_geotech"
-      ],
-      "priority": {
-        "academic": 3,
-        "structural": 3,
-        "geotech": 1,
-        "general": 2
-      }
-    },
-    {
-      "id": "proj_ce206_python",
-      "title": {
-        "en": "Numerical Analysis & Computer Programming Project (CE 206)",
-        "bn": "নিউমেরিক্যাল অ্যানালাইসিস ও কম্পিউটার প্রোগ্রামিং প্রজেক্ট (CE 206)"
-      },
-      "status": "completed",
-      "category": "digital",
-      "period": {
-        "en": "Fall 2025 (Awarded May 2026)",
-        "bn": "ফল ২০২৫ (পুরস্কৃত মে ২০২৬)"
-      },
-      "summary": {
-        "en": "Computational engineering programming project developed in Python for CE 206 Computer Programming Lab, earning the Best Presenter Award at UAP.",
-        "bn": "CE 206 কম্পিউটার প্রোগ্রামিং ল্যাবের জন্য Python-এ তৈরি কম্পিউটেশনাল প্রকৌশল প্রজেক্ট, যা UAP-তে বেস্ট প্রেজেন্টার অ্যাওয়ার্ড অর্জন করে।"
-      },
-      "metrics": {
-        "en": "Best Presenter Award (May 18, 2026) · A+",
-        "bn": "বেস্ট প্রেজেন্টার অ্যাওয়ার্ড (১৮ মে ২০২৬) · A+"
-      },
-      "tools": [
-        "Python",
-        "Numerical Methods",
-        "Technical Presentation"
-      ],
-      "tags": [
-        "cad_docs",
-        "research_3dpc",
-        "competitions"
-      ],
-      "priority": {
         "academic": 2,
         "structural": 2,
-        "geotech": 2,
-        "general": 2
-      }
-    },
-    {
-      "id": "proj_proposed_rickshaw",
-      "title": {
-        "en": "Proposed Study: Savar E-Rickshaw Mobility & Network Modeling",
-        "bn": "প্রস্তাবিত গবেষণা: সাভার ই-রিকশা চলাচল ও নেটওয়ার্ক মডেলিং"
-      },
-      "status": "proposed",
-      "category": "digital",
-      "period": {
-        "en": "Proposal Stage — Not Yet Published",
-        "bn": "প্রস্তাবনা পর্যায় — এখনো প্রকাশিত হয়নি"
-      },
-      "summary": {
-        "en": "Early-stage undergraduate research concept evaluating urban e-rickshaw route patterns and traffic dynamics in Savar using field survey data, QGIS, and simulation workflows.",
-        "bn": "ফিল্ড ডেটা, QGIS এবং সিমুলেশন পদ্ধতি ব্যবহার করে সাভার এলাকার ই-রিকশা রুট প্যাটার্ন ও যানজট বিশ্লেষণের প্রাথমিক গবেষণা প্রস্তাবনা।"
-      },
-      "tools": [
-        "QGIS",
-        "Python",
-        "MATSim (Exploring)"
-      ],
-      "tags": [
-        "surveying_geotech",
-        "research_3dpc"
-      ],
-      "priority": {
-        "academic": 4,
-        "structural": 9,
-        "geotech": 4,
-        "general": 5
-      }
-    },
-    {
-      "id": "proj_proposed_halda",
-      "title": {
-        "en": "Proposed Study: Halda River Environmental & Climate Assessment",
-        "bn": "প্রস্তাবিত গবেষণা: হালদা নদীর পরিবেশগত ও জলবায়ু মূল্যায়ন"
-      },
-      "status": "proposed",
-      "category": "geotech_surveying",
-      "period": {
-        "en": "Proposal Stage — Not Yet Published",
-        "bn": "প্রস্তাবনা পর্যায় — এখনো প্রকাশিত হয়নি"
-      },
-      "summary": {
-        "en": "Candidate research concept exploring spatial riverine monitoring, water-quality factors, and climate adaptation indicators for Bangladesh's Halda River basin.",
-        "bn": "বাংলাদেশের হালদা নদী অববাহিকার পানির গুণমান, স্থানিক পর্যবেক্ষণ এবং জলবায়ু অভিযোজন সূচক নিয়ে প্রাথমিক গবেষণা ধারণা।"
-      },
-      "tools": [
-        "QGIS",
-        "Python",
-        "Environmental Analysis"
-      ],
-      "tags": [
-        "surveying_geotech",
-        "research_3dpc"
-      ],
-      "priority": {
-        "academic": 4,
-        "structural": 9,
-        "geotech": 3,
-        "general": 5
-      }
-    },
-    {
-      "id": "proj_draft_thesis",
-      "title": {
-        "en": "Upcoming BSc Thesis & Lab Investigation",
-        "bn": "আসন্ন বিএসসি থিসিস ও ল্যাব গবেষণা"
-      },
-      "status": "draft",
-      "category": "structural",
-      "period": {
-        "en": "2027 – 2028 (Template Slot)",
-        "bn": "২০২৭ – ২০২৮ (টেমপ্লেট স্লট)"
-      },
-      "summary": {
-        "en": "Reserved showcase card ready for upcoming senior-year thesis findings, CAD drawings, lab photographs, and final PDF report.",
-        "bn": "চূড়ান্ত বর্ষের থিসিস ফলাফল, CAD ড্রয়িং, ল্যাবের ছবি এবং রিপোর্ট যুক্ত করার জন্য সংরক্ষিত কার্ড।"
-      },
-      "tools": [
-        "LaTeX / Overleaf",
-        "AutoCAD",
-        "Lab Testing"
-      ],
-      "tags": [],
-      "priority": {
-        "academic": 99,
-        "structural": 99,
-        "geotech": 99,
-        "general": 99
+        "geotech": 5,
+        "general": 3
       }
     }
   ],
