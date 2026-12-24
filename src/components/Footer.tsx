@@ -16,7 +16,7 @@ export function Footer() {
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
             <div className="flex items-center gap-2 text-[var(--accent-navy)]">
-              <img src="/images/profile-avatar.webp" alt={pick(portfolioData.profile.name, lang)} className="h-8 w-8 rounded-full border border-[var(--accent-steel)] object-cover object-top" />
+              <img src="/images/profile-avatar.webp" alt={pick(portfolioData.profile.name, lang)} className="h-8 w-8 rounded-full border border-[var(--accent-steel)] object-cover object-center shrink-0" />
               <span className="font-serif text-base font-semibold text-[var(--text-primary)]">
                 {pick(portfolioData.profile.name, lang)}
               </span>
